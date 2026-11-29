@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Insights — Report del 29 novembre 2026</title>
+<meta name="description" content="Report Wine Insights del 29 novembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:#FAF6F4;color:#2E2222;line-height:1.6}
+a{color:#722F37}
+.topbar{position:sticky;top:0;background:rgba(250,246,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid #E8DBD9;z-index:10}
+.topbar .in{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:22px;padding:13px 24px;flex-wrap:wrap}
+.brand{font-weight:800;color:#722F37;font-size:18px;text-decoration:none;letter-spacing:.2px}
+.brand span{color:#2E2222;font-weight:600}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#5C4646;text-decoration:none;font-size:14px}
+nav a:hover{color:#722F37}
+.hero{background:linear-gradient(135deg,#4A1F24,#722F37);color:#fff;padding:60px 24px}
+.hero .in{max-width:1060px;margin:0 auto}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.4px}
+.hero h1{font-size:44px;margin:18px 0 10px;line-height:1.15}
+.byline{color:#E8CDD0;font-size:16.5px;margin-top:4px}
+.byline .author{color:#fff;font-weight:600}
+.linkedin{margin-top:10px;font-size:14.5px}
+.linkedin a{color:#F3E3E4;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 16px;display:inline-block}
+.linkedin a:hover{background:rgba(255,255,255,.12)}
+.growine{margin-top:12px;font-size:15px;color:#E8CDD0;display:flex;align-items:center;gap:10px}
+.growine-logo{height:26px;width:auto;display:block}
+.growine-link{display:inline-flex;align-items:center}
+.growine-link:hover{opacity:.82}
+.notice{background:rgba(255,214,102,.16);border:1px solid rgba(255,214,102,.55);color:#FFE9B0;padding:9px 16px;border-radius:10px;display:inline-block;margin-top:12px;font-size:14px}
+.hero p{color:#F3E3E4;font-size:18px;max-width:680px}
+.hero .meta{color:#E8CDD0;font-size:14.5px;margin-top:14px}
+.hero-logo{display:block;width:430px;max-width:100%;height:auto;margin:14px 0 4px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+main{max-width:1060px;margin:0 auto;padding:40px 24px 64px}
+section{margin-bottom:56px;scroll-margin-top:76px}
+.overline{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#B08A8E;font-weight:700}
+h2.sec{font-size:30px;color:#3A2626;margin:6px 0 18px}
+.card{background:#fff;border:1px solid #E8DBD9;border-radius:16px;padding:28px}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:#F3E7E8;color:#4A1F24;text-align:left;padding:10px 12px;border-bottom:2px solid #B08A8E;font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}
+td{padding:9px 12px;border-bottom:1px solid #EFE5E3;vertical-align:top}
+tbody tr:hover td{background:#FBF4F2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.rcard{background:#fff;border:1px solid #E8DBD9;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.rcard .date{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#B08A8E;font-weight:700}
+.rcard ul{margin-left:18px;font-size:14px;color:#5C4646}
+.rcard li{margin:4px 0}
+.rcard a.more{font-size:14px;font-weight:700;text-decoration:none;color:#722F37;margin-top:auto}
+.rcard a.more:hover{text-decoration:underline}
+.howto{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.howto img{width:100%;border:1px solid #E8DBD9;border-radius:14px;background:#fff}
+.howto ul{margin:12px 0 0 20px;font-size:15px;color:#5C4646}
+.howto li{margin:6px 0}
+.note{font-size:13.5px;color:#8A6F6F;margin-top:12px}
+article h1{font-size:34px;color:#3A2626;margin:8px 0 6px}
+article h2{font-size:24px;color:#722F37;border-left:4px solid #722F37;padding-left:12px;margin:34px 0 14px}
+article h3{font-size:19px;margin:22px 0 10px;color:#3A2626}
+article p{margin:10px 0}
+article ul{margin:10px 0 10px 22px}
+article li{margin:6px 0}
+article blockquote{background:#F3E7E8;border-left:4px solid #B08A8E;padding:12px 16px;border-radius:0 10px 10px 0;color:#5C4646;margin:14px 0;font-size:15px}
+article hr{border:none;border-top:1px solid #E8DBD9;margin:26px 0}
+article code{background:#F3E7E8;border-radius:6px;padding:1px 6px;font-size:.9em}
+article pre{background:#3A2626;color:#F3E3E4;border-radius:12px;padding:16px;overflow-x:auto;margin:14px 0}
+article pre code{background:none;color:inherit}
+.meta{color:#8A6F6F;font-size:13.5px}
+.crumb{font-size:14px;margin-bottom:18px}
+.crumb a{text-decoration:none;font-weight:700}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
+.pager a{font-weight:700;text-decoration:none;color:#722F37;font-size:14.5px}
+.views{font-size:14px;font-weight:600;color:#4A1F24;background:#F3E7E8;border:1px solid #E4D2D3;border-radius:10px;padding:8px 14px;display:inline-block;margin-bottom:12px}
+footer{border-top:1px solid #E8DBD9;padding:26px 24px;color:#8A6F6F;font-size:13.5px}
+footer .in{max-width:1060px;margin:0 auto}
+.archbox{background:#fff;border:1px solid #E8DBD9;border-radius:14px;margin-top:14px;overflow:hidden}
+.archbox summary{cursor:pointer;padding:16px 20px;font-weight:700;color:#722F37;font-size:15.5px;list-style:none;display:flex;align-items:center;gap:9px;user-select:none}
+.archbox summary::-webkit-details-marker{display:none}
+.archbox summary:before{content:"▸";font-size:12px;color:#B08A8E;transition:transform .15s;display:inline-block}
+.archbox[open] summary:before{transform:rotate(90deg)}
+.archbox .archbody{border-top:1px dashed #E8DBD9;padding:6px 20px 18px}
+.month{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#B08A8E;font-weight:700;margin:14px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;background:#F3E7E8;border:1px solid #E4D2D3;color:#4A1F24;border-radius:999px;padding:5px 13px;font-size:13.5px;text-decoration:none}
+.chip:hover{background:#EAD5D6;text-decoration:none}
+table.compact{font-size:12.5px}
+table.compact th,table.compact td{padding:6px 9px}
+.count-note{font-size:13px;color:#8A6F6F;margin:12px 0 0}
+/* --- hero fotografico --- */
+.hero{position:relative;overflow:hidden;background:#3A1F23;padding:64px 24px 56px}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 40%;opacity:.52}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(52,18,24,.93) 0%,rgba(114,47,55,.82) 52%,rgba(52,18,24,.62) 100%);z-index:1}
+.hero .in{position:relative;z-index:2}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px;max-width:760px}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:13px 16px}
+.stat b{display:block;font-size:29px;line-height:1.15;color:#fff;font-weight:800}
+.stat span{font-size:12.5px;color:#EAD2D5;letter-spacing:.3px}
+/* --- card report con foto --- */
+.rcard{padding:0;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.rcard:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(114,47,55,.13)}
+.rcard .cover{position:relative;height:126px;background:#722F37 center/cover no-repeat}
+.rcard .cover .cc{position:absolute;inset:0;background:linear-gradient(180deg,rgba(52,18,24,.10),rgba(52,18,24,.76))}
+.rcard .cover .tag{position:absolute;left:14px;right:14px;bottom:9px;color:#fff;font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:800;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.rcard .body{padding:15px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+/* --- directory fonti --- */
+.fhero{background:#3A1F23 center 38%/cover no-repeat;color:#fff;padding:48px 24px 40px;position:relative;overflow:hidden}
+.fhero:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(52,18,24,.95) 0%,rgba(114,47,55,.88) 55%,rgba(52,18,24,.80) 100%);z-index:1}
+.fhero .in{max-width:1060px;margin:0 auto;position:relative;z-index:2}
+.fhero h1{font-size:38px;margin:14px 0 10px;line-height:1.15}
+.fhero p{color:#F3E3E4;font-size:17px;max-width:700px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:13px;margin-top:6px}
+.fcard{background:#fff;border:1px solid #E8DBD9;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.fcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(114,47,55,.13)}
+.frow{display:flex;gap:13px;padding:15px 16px 13px;align-items:flex-start}
+.chip{width:46px;height:46px;border-radius:13px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14.5px;letter-spacing:.4px;box-shadow:inset 0 -14px 20px rgba(0,0,0,.10)}
+.ftxt{min-width:0}
+.wall{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;margin:0 0 6px;scrollbar-width:thin}
+.wall img{height:118px;width:auto;border-radius:12px;border:1px solid #E8DBD9;flex:0 0 auto;opacity:.94;transition:opacity .15s,transform .15s}
+.wall img:hover{opacity:1;transform:translateY(-2px)}
+.fbody{padding:0 16px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.fbody h3,.ftxt h3{font-size:15.5px;line-height:1.3;color:#2E2222;font-weight:700;margin-bottom:3px}
+.ftxt h3 a{text-decoration:none;color:inherit}
+.ftxt h3 a:hover{color:#722F37}
+.fbody p{font-size:13px;color:#6B5555;line-height:1.46}
+.fmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.tagacc{font-size:10.5px;text-transform:uppercase;letter-spacing:.7px;padding:3px 9px;border-radius:999px;background:#F3E7E8;color:#722F37;font-weight:800}
+.tagcat{font-size:10.5px;padding:3px 9px;border-radius:999px;background:#EFE7F6;color:#5A3E7A;font-weight:800;letter-spacing:.3px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 8px}
+.filters button{cursor:pointer;background:#fff;border:1px solid #E4D2D3;border-radius:999px;padding:7px 15px;font-size:13.5px;color:#4A1F24;font-family:inherit;transition:background .12s}
+.filters button:hover{background:#FBF4F2}
+.filters button.on{background:#722F37;color:#fff;border-color:#722F37}
+.searchbox{width:100%;max-width:430px;padding:11px 18px;border:1px solid #E4D2D3;border-radius:999px;font-size:14.5px;font-family:inherit;background:#fff;margin-bottom:6px}
+.hidden{display:none !important}
+.cathead{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#B08A8E;font-weight:800;margin:34px 0 12px;border-bottom:1px solid #EADEDC;padding-bottom:8px}
+.report-cover{height:210px;border-radius:16px;background:#722F37 center/cover no-repeat;margin-bottom:18px;position:relative;overflow:hidden}
+.report-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(52,18,24,0),rgba(52,18,24,.35))}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.tile{position:relative;height:150px;border-radius:14px;overflow:hidden;background:#722F37 center/cover no-repeat;display:block;text-decoration:none}
+.tile .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(52,18,24,.12),rgba(52,18,24,.80))}
+.tile .lb{position:absolute;left:15px;right:15px;bottom:12px;color:#fff;font-weight:800;font-size:15px;line-height:1.25;z-index:2}
+.tile .lb small{display:block;font-weight:600;font-size:11.5px;letter-spacing:1.1px;text-transform:uppercase;color:#F0D6D9;margin-top:3px}
+@media(max-width:820px){.howto{grid-template-columns:1fr}.hero h1{font-size:34px}.fhero h1{font-size:30px}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body><div class="topbar"><div class="in"><a class="brand" href="../index.html">Wine <span>Insights</span></a><nav><a href="../index.html#analisi">Ultime analisi</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#archivio-storico">Archivio storico</a><a href="fonti.html">Fonti</a><a href="../index.html#come-funziona">Come funziona</a></nav></div></div><main><div class="crumb"><a href="../index.html">← Torna alla dashboard</a></div><div class="report-cover" style="background-image:url(../assets/covers/c5.jpg?v=mx1qvn5z)"></div><div class="card article"><div class="meta">Report generato automaticamente il 29 novembre 2026 — dati da ricerche web, fonti originali in calce.</div><h1>Wine Insights — 29 novembre 2026</h1><blockquote>Rotazione geografica di oggi: <strong>Germania</strong> (giorno 29 mod 10 → indice 9). Seconda area: <strong>il quadro globale</strong>, con le stime OIV e il crollo dello sfuso. <strong>Limiti</strong>: i dati di vendita del terzo trimestre tedesco sono diffusi dal DWI su elaborazione NielsenIQ senza il dettaglio dei volumi, quindi il divario tra vini tedeschi e mercato non è quantificabile; la vendemmia 2026 tedesca era già stata trattata il 9 novembre, oggi torno sul tema solo per i dati definitivi regionali e per la vendemmia del ghiaccio. Nessuna nuova pubblicazione scientifica tra il 27 e il 29 novembre.</blockquote>
+<h2 id="sintesi-esecutiva">Sintesi esecutiva</h2>
+<ul>
+<li><strong>Germania (1ª area): la vendemmia si chiude a 7,7 milioni di ettolitri, identica al 2025 ma 10% sotto la media decennale</strong> — le stime definitive del DWI (21 ottobre) correggono al rialzo il −20% ipotizzato in estate: la siccità ha pesato meno del previsto dove i suoli trattengono acqua.</li>
+<li><strong>Germania (1ª area): tre regioni su quattro sorprendono, Mosel e Franken no</strong> — Rheinhessen tiene 2,3 milioni di ettolitri, Pfalz cresce del 12% sul 2025 debole, Baden del 3%; Mosel scende a 610.000 ettolitri, uno dei valori più bassi degli ultimi anni, e Franken resta 20% sotto la media decennale.</li>
+<li><strong>Germania (1ª area): la vendemmia del ghiaccio è arrivata il 24 novembre, con due mesi di anticipo</strong> — −7 °C a Nieder-Olm, uve fino a 140 °Oechsle: in Renania-Palatinato sono stati dichiarati 79 ettari per l'Eiswein contro i 17 del 2025.</li>
+<li><strong>Germania (1ª area): il mercato interno perde il 6% nel terzo trimestre, ma i vini tedeschi perdono meno</strong> — è la lettura del DWI su dati NielsenIQ: un segnale di tenuta relativa, non di ripresa.</li>
+<li><strong>Mondo (2ª area): l'OIV stima 225 milioni di ettolitri, quarto anno consecutivo sotto la media</strong> — il dato è a −1% sul 2025 e a −7% sulla media quinquennale.</li>
+<li><strong>Mondo (2ª area): lo sfuso crolla, −18,8% in valore nel primo trimestre</strong> — 566 milioni di euro e 7,1 milioni di ettolitri: la crisi del vino a basso prezzo è più profonda di quella dell'imbottigliato.</li>
+</ul>
+<h2 id="statistiche-dati">Statistiche &amp; dati</h2>
+<div class="tablewrap"><table><thead><tr><th>Indicatore</th><th>Valore</th><th>Variazione / Nota</th><th>Fonte</th></tr></thead><tbody><tr><td>Produzione vino Germania 2026</td><td>7,7 mln hl</td><td>Pari al 2025; −10% sulla media decennale</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Rheinhessen 2026</td><td>2,3 mln hl</td><td>Stabile sul 2025; −8% sul lungo periodo</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Pfalz 2026</td><td>2,1 mln hl</td><td>+12% sul 2025; −5% sul decennio</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Baden 2026</td><td>1,0 mln hl</td><td>+3% sul 2025; −12% sul decennio</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Mosel 2026</td><td>610.000 hl</td><td>Uno dei raccolti più bassi degli ultimi anni</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Franken 2026</td><td>326.000 hl</td><td>−20% sulla media decennale</td><td><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">DWI via Meininger</a></td></tr><tr><td>Ettari dichiarati per Eiswein in Renania-Palatinato</td><td>79 ha</td><td>Contro 17 ha nel 2025</td><td><a href="https://www.deutscheweine.de/news-medien/meldungen/meldung/1843/eiswein-kr%C3%B6nt-den-spitzenjahrgang-2026" target="_blank" rel="noopener">DWI</a></td></tr><tr><td>Produzione mondiale di vino 2026 (OIV)</td><td>225 mln hl</td><td>Intervallo 220-230; −1% sul 2025, −7% sulla media 5 anni</td><td><a href="https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates" target="_blank" rel="noopener">OIV</a></td></tr><tr><td>Export mondiale di vino sfuso, Q1 2026</td><td>566 mln €</td><td>−18,8% in valore; −18,9% in volume (7,1 mln hl)</td><td><a href="https://winenews.it/en/global-bulk-wine-a-sharp-decline-in-value-to-e566-million-18-8-in-the-first-quarter-of-2026_600559" target="_blank" rel="noopener">WineNews</a></td></tr></tbody></table></div>
+<h2 id="notizie">Notizie</h2>
+<ul>
+<li><strong>GERMANIA (1ª area): vendemmia finale a 7,7 milioni di ettolitri, un pareggio che vale un'arretramento</strong> — le stime definitive del DWI, diffuse il 21 ottobre, fissano il raccolto 2026 esattamente sui livelli del 2025 ma dieci punti sotto la media decennale. È una correzione importante rispetto alle previsioni di agosto, che indicavano un calo del 20%: la siccità estiva ha inciso in modo molto disomogeneo a seconda della distribuzione delle piogge e della capacità di ritenzione idrica dei suoli. Il DWI giudica la qualità "molto buona" in tutte e 13 le regioni, con uve sane e maturazioni elevate. (<a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">Meininger / DWI</a>)</li>
+<li><strong>GERMANIA (1ª area): la geografia del raccolto racconta due Germanie</strong> — Rheinhessen si ferma a 2,3 milioni di ettolitri (-8% sul lungo periodo), Pfalz recupera il 12% sul 2025 debole, Baden cresce del 3%. Dall'altra parte Mosel scende a 610.000 ettolitri — uno dei raccolti più bassi degli ultimi anni — e Franken resta a 326.000, venti punti sotto la media decennale. Nahe, Rheingau e Hessische Bergstraße chiudono in doppia cifra positiva sull'anno prima. (<a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">Meininger / DWI</a>)</li>
+<li><strong>GERMANIA (1ª area): Eiswein al 24 novembre, con la luna piena e sette gradi sotto zero</strong> — a Nieder-Olm, in Rheinhessen, le prime uve da ghiaccio sono state raccolte all'alba con −7 °C: fino a 140 °Oechsle su Souvignier Gris e Silvaner dell'azienda Bischofsmühle. La raccolta è partita anche in altre località della Rheinhessen, in Pfalz e sulla Hessische Bergstraße, mentre Sachsen e Saale-Unstrut attendono il fine settimana. In Renania-Palatinato sono stati dichiarati 79 ettari a Eiswein (39 in Rheinhessen, 35 in Pfalz) contro i 17 del 2025. (<a href="https://www.deutscheweine.de/news-medien/meldungen/meldung/1843/eiswein-kr%C3%B6nt-den-spitzenjahrgang-2026" target="_blank" rel="noopener">DWI</a>)</li>
+<li><strong>GERMANIA (1ª area): il mercato perde il 6%, i vini nazionali tengono meglio</strong> — nel terzo trimestre 2026 gli acquisti di vino in Germania sono calati di circa il 6% sull'anno precedente, ma secondo l'analisi NielsenIQ commissionata dal DWI i vini tedeschi hanno avuto un andamento migliore del mercato nel suo complesso. Il DWI non ha pubblicato i volumi che sostengono questa valutazione: il divario esiste, la sua dimensione no. (<a href="https://magazine.wein.plus/news/german-wine-market-continues-to-shrink-a-total-of-six-percent-less-sales-than-a-year-ago" target="_blank" rel="noopener">WineNews/wein.plus</a>, <a href="https://www.vinetur.com/en/20261111110827/german-wines-outperformed-germany-s-shrinking-wine-market-in-the-third-quarter-the-industry-group-said.html" target="_blank" rel="noopener">Vinetur</a>)</li>
+<li><strong>MONDO (2ª area): 225 milioni di ettolitri, e non è una buona notizia</strong> — la prima stima OIV per il 2026 indica un intervallo tra 220 e 230 milioni di ettolitri, con 225 come proiezione centrale: circa l'1% in meno del 2025 (227 milioni) e il 7% sotto la media quinquennale. È il quarto anno consecutivo sotto media — una serie che non ha precedenti nella storia recente del settore e che somma clima e condizioni di mercato. (<a href="https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates" target="_blank" rel="noopener">OIV</a>)</li>
+<li><strong>MONDO (2ª area): lo sfuso si dimezza in valore, e spiega la crisi meglio dei titoli</strong> — nel primo trimestre 2026 gli scambi mondiali di vino sfuso sono scesi a 566 milioni di euro (-18,8%) e a 7,1 milioni di ettolitri (-18,9%), con prezzi medi sostanzialmente stabili: è quindi una contrazione di quantità, non di prezzo. Il dato è coerente con la chiusura dei mercati a basso valore aggiunto e con la riduzione delle scorte lungo la filiera. (<a href="https://winenews.it/en/global-bulk-wine-a-sharp-decline-in-value-to-e566-million-18-8-in-the-first-quarter-of-2026_600559" target="_blank" rel="noopener">WineNews</a>)</li>
+</ul>
+<h2 id="ricerca-innovazione">Ricerca &amp; Innovazione</h2>
+<ul>
+<li><strong>Le stime di vendemmia come strumento di governo della filiera</strong> — il caso tedesco mostra quanto conti la tempistica: la previsione di agosto indicava −20%, quella definitiva di ottobre +0% sull'anno prima. Tra le due versioni cambiano le decisioni di acquisto degli imbottigliatori, i contratti di conferimento e le politiche di prezzo. Per un'azienda che compra uva o vino base, la lezione è che una stima provvisoria va trattata come uno scenario, con un intervallo e una data di revisione, non come un numero.</li>
+<li><strong>Nota di trasparenza</strong>: tra il 27 e il 29 novembre non risultano nuove pubblicazioni su OENO One, IVES Technical Reviews o AJEV; l'ultimo contributo scientifico trattato resta quello del 26 novembre sulla permeabilità del tappo e la mineralità dei bianchi.</li>
+</ul>
+<h2 id="conoscenza-enologica-del-giorno">Conoscenza enologica del giorno</h2>
+<p><strong>Come nasce un Eiswein, e perché il 24 novembre è una data eccezionale</strong></p>
+<p>L'Eiswein non è un vino di botrite: è un vino di concentrazione fisica. Le uve restano sulla pianta fino a quando la temperatura scende almeno a −7 °C — la soglia fissata dalla normativa tedesca perché la raccolta e la pigiatura avvengano con le bacche congelate — e vengono lavorate senza scongelarle. In pressa l'acqua, che è ghiacciata, resta nella massa sotto forma di cristalli; ciò che cola è solo la parte liquida concentrata: zuccheri, acidi, precursori aromatici. Il risultato sono mosti che partono da almeno 120 °Oechsle (quest'anno fino a 140) e vini con residuo zuccherino spesso oltre i 100 grammi per litro e alcol intorno ai 7% vol.</p>
+<p>Il punto enologico è che la fermentazione di un mosto così concentrato è difficile: l'alta pressione osmotica stressa le levature e la fermentazione procede lentamente, spesso fermandosi prima. Per questo l'Eiswein si fa su uve sanissime — la buccia integra è la condizione perché il vino mantenga un bouquet floreale e fresco invece dei sentori di frutta secca e fungo tipici delle selezioni tardive da uve appassite. Ernst Büscher del DWI lo spiega bene: il ghiaccio non aggiunge nulla, conserva e concentra ciò che c'era.</p>
+<p>Ed è qui che sta l'eccezionalità del 24 novembre. La soglia di −7 °C in Germania si raggiunge di norma a gennaio o febbraio, non a fine novembre: quest'anno la vendemmia era già finita in anticipo per il caldo e il primo freddo è arrivato presto, con una notte di luna piena e cielo sereno — condizioni ideali perché il raffreddamento notturno sia rapido e uniforme. Il dato che misura l'effetto sul territorio è la superficie dichiarata: 79 ettari in Renania-Palatinato contro 17 nel 2025. È anche un esempio di come una varietà resistente (il Souvignier Gris, con buccia spessa) semplifichi la gestione: resta sana più a lungo, che è esattamente ciò che serve per lasciare le uve in pianta fino al gelo. (<a href="https://www.deutscheweine.de/news-medien/meldungen/meldung/1843/eiswein-kr%C3%B6nt-den-spitzenjahrgang-2026" target="_blank" rel="noopener">DWI</a>)</p>
+<h2 id="fonti">Fonti</h2>
+<ul>
+<li><a href="https://www.deutscheweine.de/news-medien/meldungen/meldung/1843/eiswein-kr%C3%B6nt-den-spitzenjahrgang-2026" target="_blank" rel="noopener">DWI — Eiswein krönt den Spitzenjahrgang 2026 (24/11/2026)</a></li>
+<li><a href="https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/weinmosternte-auf-gleicher-hoehe-wie-im-vorjahr" target="_blank" rel="noopener">Meininger — Weinmosternte auf gleicher Höhe wie im Vorjahr (21/10/2026)</a></li>
+<li><a href="https://www.vinetur.com/en/20261111110827/german-wines-outperformed-germany-s-shrinking-wine-market-in-the-third-quarter-the-industry-group-said.html" target="_blank" rel="noopener">Vinetur — German wines outperformed Germany's shrinking wine market in Q3 (11/11/2026)</a></li>
+<li><a href="https://magazine.wein.plus/news/german-wine-market-continues-to-shrink-a-total-of-six-percent-less-sales-than-a-year-ago" target="_blank" rel="noopener">wein.plus — German wine market continues to shrink</a></li>
+<li><a href="https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates" target="_blank" rel="noopener">OIV — OIV releases 2026 world wine production first estimates (18/11/2026)</a></li>
+<li><a href="https://winenews.it/en/global-bulk-wine-a-sharp-decline-in-value-to-e566-million-18-8-in-the-first-quarter-of-2026_600559" target="_blank" rel="noopener">WineNews — Global bulk wine, a sharp decline in value to €566 million</a></li>
+<li><a href="https://www.winesofgermany.com/news-media" target="_blank" rel="noopener">Wines of Germany — News &amp; Media</a></li>
+</ul></div><div class="pager"><span></span><a href="2026-11-26.html">Più vecchio (26 novembre 2026) →</a></div></main><footer><div class="in"><div class="views">Visualizzazioni totali: <span id="view-count">…</span></div><script>(function () {var el = document.getElementById("view-count");if (!el) return;var url = "https://abacus.jasoncameron.dev/hit/wine-insights-site/total";var done = false;function show(n, note) { el.textContent = Number(n).toLocaleString("it-IT") + (note ? " " + note : ""); }function fallback() { if (done) return; done = true; var loc = 0; try { loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10); } catch (e) {} show(loc, "(questo dispositivo)"); }try { var loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10) + 1; localStorage.setItem("wiLocalViews", String(loc)); } catch (e) {}try { var xhr = new XMLHttpRequest(); xhr.open("GET", url); xhr.responseType = "json";xhr.onload = function () { if (xhr.status === 200 && xhr.response && typeof xhr.response.value === "number") { done = true; show(xhr.response.value); } else { fallback(); } };xhr.onerror = fallback; xhr.send(); } catch (e) { fallback(); }try { fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); }).then(function (g) {var cc = (g.country_code || "").toUpperCase();var list = ["IT","US","FR","DE","GB","CH","ES","PT","AT","BE","NL","LU","BR","AR","CL","MX","CA","AU","NZ","ZA","CN","JP","IN","KR"];var key = (cc && list.indexOf(cc) >= 0) ? "geo-" + cc : "geo-ALTRO";var x = new XMLHttpRequest(); x.open("GET", "https://abacus.jasoncameron.dev/hit/wine-insights-geo/" + key); x.send();}).catch(function () {}); } catch (e) {}})();</script>Made by <strong>Alberto Cugnetto PhD</strong> with <strong>AutoClaw</strong> · <a href="https://www.linkedin.com/in/alberto-cugnetto-ph-d-03aa3418/" target="_blank" rel="noopener">Profilo LinkedIn</a> · Piattaforma realizzata nel contesto del progetto <a href="https://growine.it/" target="_blank" rel="noopener"><strong>GROWINE</strong></a> <img src="../assets/logo-growine-white.png" alt="GROWINE — Wine Consulting" style="height:13px;vertical-align:middle;border:0"><br>Contenuti generati automaticamente da ricerche web (Wine Insights, OpenClaw). Verificare i dati numerici sulle fonti originali prima di usarli in decisioni commerciali o pubblicazioni.<br>Pagina rigenerata il 29 novembre 2026 alle ore 12:17 (Europe/Rome).</div></footer></body></html>
