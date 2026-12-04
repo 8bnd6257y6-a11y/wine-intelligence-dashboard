@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Insights — Report del 4 dicembre 2026</title>
+<meta name="description" content="Report Wine Insights del 4 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta name="theme-color" content="#17100F">
+<meta property="og:title" content="Wine Insights — Report del 4 dicembre 2026">
+<meta property="og:description" content="Report Wine Insights del 4 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1113; --ink-2:#3A2C2E; --body:#403235; --muted:#7C6669;
+  --wine:#6E1F2B; --wine-2:#8E3A46; --clay:#C0765A; --clay-2:#D89B7E;
+  --sand:#FAF5F0; --sand-2:#F4EAE2; --paper:#FFFFFF; --line:#E8DAD1;
+  --sage:#2F5B4C; --gold:#BE9A46;
+  --maxw:1180px; --r:18px;
+  --serif:'Fraunces',ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
+  --sh-1:0 1px 2px rgba(26,17,19,.04),0 8px 24px -12px rgba(26,17,19,.14);
+  --sh-2:0 2px 6px rgba(26,17,19,.05),0 26px 50px -24px rgba(26,17,19,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--sand);color:var(--body);line-height:1.65;font-size:16.5px;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-feature-settings:"kern" 1,"liga" 1}
+img{max-width:100%}
+a{color:var(--wine);text-underline-offset:.18em;text-decoration-thickness:1px}
+::selection{background:#E8C9BE;color:var(--ink)}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4px}
+
+/* ---------- barra di avanzamento + topbar ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,var(--wine),var(--clay) 70%,var(--gold));z-index:60;transition:transform .1s linear}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(250,245,240,.82);
+  backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(232,218,209,.9)}
+.topbar .in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:22px;padding:12px 24px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
+.brand .mk{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;color:#fff;font-size:15px;
+  font-family:var(--serif);font-weight:600;background:linear-gradient(145deg,var(--wine-2),var(--wine) 70%,#4A1420);
+  box-shadow:inset 0 -8px 14px rgba(0,0,0,.22),0 4px 10px -6px rgba(110,31,43,.7)}
+.brand .wm{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.brand .wm em{font-style:italic;color:var(--wine)}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--ink-2);text-decoration:none;font-size:13.5px;font-weight:500;padding:7px 11px;border-radius:9px;
+  transition:background .16s,color .16s}
+nav a:hover{background:var(--sand-2);color:var(--wine)}
+.nav-cta{flex:0 0 auto;text-decoration:none;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#fff;
+  background:var(--ink);padding:9px 15px;border-radius:999px;transition:background .16s,transform .16s}
+.nav-cta:hover{background:var(--wine);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#20151A;color:#fff;padding:76px 24px 0}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 42%;opacity:.42;
+  transform:scale(1.04);filter:saturate(.92)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.90) 0%,rgba(28,14,18,.80) 45%,rgba(20,11,14,.96) 100%),
+             radial-gradient(900px 460px at 78% 8%,rgba(192,118,90,.28),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.30;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:3px 3px;mix-blend-mode:overlay}
+.hero .in{position:relative;z-index:3;max-width:var(--maxw);margin:0 auto}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.20);padding:7px 14px;border-radius:999px;font-size:12.5px;
+  letter-spacing:.04em;color:#F6E6E1;font-weight:500;text-transform:uppercase}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:var(--clay-2);box-shadow:0 0 0 3px rgba(216,155,126,.25);
+  animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,74px);line-height:.98;
+  letter-spacing:-.028em;margin:22px 0 0;color:#fff;text-wrap:balance}
+.hero h1 em{font-style:italic;color:#F0C9B6;font-weight:300}
+.hero .deck{color:#EBD8D2;font-size:17.5px;line-height:1.62;max-width:520px;margin:20px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--sand);color:var(--ink);text-decoration:none;
+  font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  box-shadow:0 10px 28px -14px rgba(0,0,0,.7)}
+.cta span{transition:transform .18s}
+.cta:hover{transform:translateY(-2px);background:#fff}
+.cta:hover span{transform:translateX(3px)}
+.cta-ghost{display:inline-flex;align-items:center;gap:8px;color:#F2DFD9;text-decoration:none;font-size:14px;font-weight:500;
+  padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.26);transition:background .18s,border-color .18s}
+.cta-ghost:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:30px;font-size:13.5px;color:#D9C2BC}
+.meta-row .author{color:#fff;font-weight:600}
+.meta-row a{color:#F3E3E4;text-decoration:none;border-bottom:1px solid rgba(243,227,228,.35);padding-bottom:1px}
+.meta-row a:hover{border-color:#F3E3E4}
+.meta-row .sep{width:1px;height:14px;background:rgba(255,255,255,.22)}
+.growine{display:flex;align-items:center;gap:9px}
+.growine-logo{height:22px;width:auto;display:block;opacity:.92}
+.growine-link{display:inline-flex;align-items:center}
+.growine-link:hover{opacity:.75}
+/* pannello report in hero */
+.hero-panel{position:relative;background:rgba(255,252,250,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:14px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.85);display:flex;flex-direction:column;gap:12px}
+.hp-top{display:flex;justify-content:space-between;align-items:center;padding:2px 6px 0;font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#E4CBC5;font-weight:600}
+.hp-cover{position:relative;height:158px;border-radius:14px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.hp-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.55))}
+.hp-area{position:absolute;left:12px;bottom:11px;z-index:2;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  font-weight:700;color:#2A1A1D;background:rgba(250,245,240,.94);padding:5px 11px;border-radius:999px}
+.hp-list{list-style:none;padding:0 4px;display:flex;flex-direction:column;gap:9px}
+.hp-list li{position:relative;padding-left:15px;font-size:13.2px;line-height:1.45;color:#EFDCD6}
+.hp-list li:before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--clay-2)}
+.hp-link{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#fff;font-size:13.5px;
+  font-weight:600;padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.12);transition:background .18s}
+.hp-link:hover{background:rgba(255,255,255,.20)}
+/* strip numeri */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:46px;border-top:1px solid rgba(255,255,255,.16);position:relative;z-index:3}
+.stat{padding:22px 22px 26px 0;border-right:1px solid rgba(255,255,255,.10)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1;color:#fff;letter-spacing:-.02em}
+.stat span{display:block;margin-top:7px;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#D3BAB4;font-weight:500}
+.notice{background:rgba(190,154,70,.14);border:1px solid rgba(190,154,70,.45);color:#F4E2BC;padding:10px 16px;
+  border-radius:12px;display:inline-block;margin-top:18px;font-size:13.5px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- marquee titoli ---------- */
+.marquee{background:#160E11;color:#E9D6D0;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.07)}
+.marquee .track{display:flex;gap:0;width:max-content;animation:marq 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:14px;padding:13px 26px;font-size:13px;white-space:nowrap;color:#E2CCC6}
+.marquee span:after{content:"✦";color:var(--clay);font-size:11px;margin-left:8px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- layout ---------- */
+main{max-width:var(--maxw);margin:0 auto;padding:76px 24px 96px}
+section{margin-bottom:88px;scroll-margin-top:88px}
+.overline{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.20em;text-transform:uppercase;
+  color:var(--wine);font-weight:700}
+.overline .n{font-family:var(--mono);font-size:11px;letter-spacing:0;color:var(--muted);border:1px solid var(--line);
+  border-radius:6px;padding:2px 6px;background:#fff}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:12px 0 26px;flex-wrap:wrap}
+h2.sec{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,40px);line-height:1.06;
+  letter-spacing:-.02em;color:var(--ink);margin:0;text-wrap:balance}
+.sec-head .lead{font-size:15px;color:var(--muted);max-width:420px;line-height:1.55}
+.sec-head .lead a{font-weight:600}
+
+/* ---------- card generica ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--sh-1)}
+.tablewrap{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+th{background:var(--sand-2);color:var(--ink);text-align:left;padding:11px 14px;font-size:11px;text-transform:uppercase;
+  letter-spacing:.11em;font-weight:700;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid #F1E6DF;vertical-align:top;color:var(--body)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#FCF7F3}
+td strong{color:var(--ink);font-variant-numeric:tabular-nums}
+table.compact{font-size:12.5px}
+table.compact th,table.compact td{padding:7px 10px}
+
+/* ---------- report in evidenza ---------- */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:start}
+.feature>*{min-width:0}
+.feature .article{box-shadow:var(--sh-2)}
+.toc{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
+.toc .toc-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.toc ol{list-style:none;counter-reset:t;display:flex;flex-direction:column;gap:2px;margin:0}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:10px;text-decoration:none;color:var(--ink-2);font-size:13.5px;padding:8px 10px;border-radius:9px;line-height:1.35}
+.toc a:before{content:counter(t,decimal-leading-zero);font-family:var(--mono);font-size:10.5px;color:var(--clay);padding-top:2px}
+.toc a:hover{background:#fff;color:var(--wine)}
+.toc .toc-meta{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+/* ---------- griglia report ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:22px}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden;display:flex;
+  flex-direction:column;gap:0;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s;box-shadow:var(--sh-1)}
+.rcard:hover{transform:translateY(-5px);box-shadow:var(--sh-2)}
+.rcard .cover{position:relative;height:172px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.rcard .cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.02),rgba(20,11,14,.62));
+  transition:opacity .22s}
+.rcard:hover .cover:before{opacity:.85}
+.rcard .cover .cc{position:absolute;inset:0}
+.rcard .cover .tag{position:absolute;left:14px;top:13px;color:#2A1A1D;background:rgba(250,245,240,.94);
+  font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:5px 11px;border-radius:999px}
+.rcard .cover .dd{position:absolute;left:16px;bottom:12px;color:#fff;font-family:var(--serif);font-size:26px;letter-spacing:-.02em;line-height:1}
+.rcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.rcard .date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rcard ul{margin:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.rcard li{position:relative;padding-left:14px;font-size:13.8px;color:var(--ink-2);line-height:1.48}
+.rcard li:before{content:"";position:absolute;left:0;top:.6em;width:5px;height:1px;background:var(--clay);border-radius:2px}
+.rcard a.more{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;text-decoration:none;color:var(--wine);
+  display:inline-flex;align-items:center;gap:6px}
+.rcard a.more:hover{gap:10px;transition:gap .18s}
+.count-note{font-size:13px;color:var(--muted);margin-top:20px}
+
+/* ---------- KPI cards ---------- */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:14px}
+.kpi-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px 15px;display:flex;
+  flex-direction:column;gap:8px;transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden}
+.kpi-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--clay);opacity:.55}
+.kpi-card:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
+.k-top{display:flex;justify-content:space-between;gap:8px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);font-weight:700}
+.k-num{font-family:var(--serif);font-size:clamp(26px,2.3vw,32px);line-height:1;letter-spacing:-.025em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.k-num.neg{color:#9A3B34}
+.k-num.pos{color:var(--sage)}
+.k-unit{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+.k-lab{font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.k-lab b{font-weight:600;color:var(--ink)}
+
+/* ---------- copertura geografica ---------- */
+.cov{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:4px}
+.cov-row{display:grid;grid-template-columns:104px 1fr 32px;align-items:center;gap:12px}
+.cov-row .nm{font-size:13px;font-weight:600;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cov-bar{height:8px;border-radius:999px;background:var(--sand-2);overflow:hidden}
+.cov-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--wine),var(--clay));
+  transform-origin:0 50%;animation:grow .9s cubic-bezier(.2,.7,.3,1) both}
+.cov-row .vl{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ---------- banda ricerca ---------- */
+.research{background:#17100F;color:#F3E3DD;border-radius:26px;padding:44px 44px 40px;position:relative;overflow:hidden}
+.research:before{content:"";position:absolute;inset:0;background:radial-gradient(680px 320px at 88% -10%,rgba(192,118,90,.26),transparent 65%),
+  radial-gradient(520px 300px at 5% 110%,rgba(47,91,76,.30),transparent 70%);pointer-events:none}
+.research .overline{color:var(--clay-2);position:relative}
+.research h2.sec{color:#fff;position:relative}
+.research .lead{color:#CDB6B0;position:relative}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px;position:relative}
+.res-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 19px;
+  display:flex;flex-direction:column;gap:9px;transition:background .2s,transform .2s}
+.res-card:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}
+.res-badge{align-self:flex-start;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#0F2E25;
+  background:#8FC6B1;padding:4px 9px;border-radius:999px}
+.res-card h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25;color:#fff;letter-spacing:-.01em}
+.res-card p{font-size:13px;line-height:1.5;color:#D3BDB7}
+.res-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:4px}
+.res-foot span{font-size:11px;color:#9C8883;letter-spacing:.06em;text-transform:uppercase}
+.res-card a{font-size:12.5px;font-weight:700;color:#F0C9B6;text-decoration:none}
+.res-card a:hover{text-decoration:underline}
+
+/* ---------- directory in home ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:14px;margin-top:8px}
+.tile{position:relative;height:196px;border-radius:18px;overflow:hidden;background:var(--wine) center/cover no-repeat;display:block;text-decoration:none}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.78));
+  transition:opacity .2s}
+.tile:hover:before{opacity:.86}
+.tile .ov{position:absolute;inset:0}
+.tile .lb{position:absolute;left:16px;right:16px;bottom:15px;color:#fff;font-family:var(--serif);font-weight:400;
+  font-size:20px;line-height:1.2;z-index:2;letter-spacing:-.01em}
+.tile .lb small{display:block;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:#EBCFC7;margin-top:5px}
+
+/* ---------- come funziona ---------- */
+.howto{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center}
+.howto img{width:100%;border:1px solid var(--line);border-radius:16px;background:#fff}
+.howto ul{margin:14px 0 0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.howto li{position:relative;padding-left:20px;font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.howto li:before{content:"→";position:absolute;left:0;top:0;color:var(--clay);font-size:13px}
+.note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
+
+/* ---------- articolo ---------- */
+.article h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,40px);color:var(--ink);margin:8px 0 6px;letter-spacing:-.02em}
+.article h2{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.5vw,28px);color:var(--ink);letter-spacing:-.015em;
+  padding-left:0;border-left:none;margin:40px 0 14px;display:flex;align-items:baseline;gap:12px}
+.article h2:before{content:"";width:22px;height:2px;background:var(--clay);border-radius:2px;flex:0 0 auto;transform:translateY(-6px)}
+.article h3{font-size:18px;font-weight:700;margin:26px 0 8px;color:var(--ink);line-height:1.35}
+.article p{margin:12px 0;font-size:16.8px;line-height:1.78;color:var(--body)}
+.article ul,.article ol{margin:12px 0 14px;padding-left:0;list-style:none}
+.article ul li{position:relative;padding-left:20px;margin:11px 0;font-size:16.3px;line-height:1.72}
+.article ul li:before{content:"";position:absolute;left:2px;top:.75em;width:6px;height:6px;border-radius:50%;
+  background:var(--clay);opacity:.85}
+.article ol{counter-reset:a;padding-left:0}
+.article ol li{position:relative;padding-left:26px;margin:11px 0;counter-increment:a}
+.article ol li:before{content:counter(a);position:absolute;left:0;top:.1em;font-family:var(--mono);font-size:11px;color:var(--clay)}
+.article blockquote{background:var(--sand-2);border-left:3px solid var(--clay);padding:16px 20px;border-radius:0 14px 14px 0;
+  color:var(--ink-2);margin:20px 0;font-size:15.5px;font-style:italic;font-family:var(--serif)}
+.article hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+.article code{background:var(--sand-2);border-radius:6px;padding:1px 6px;font-size:.88em;font-family:var(--mono)}
+.article pre{background:#221719;color:#F5E4DE;border-radius:14px;padding:18px;overflow-x:auto;margin:16px 0}
+.article pre code{background:none;color:inherit}
+.article strong{color:var(--ink);font-weight:650}
+.article table{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.6px}
+.article .tablewrap{margin:18px 0}
+.article td{font-size:13.6px;line-height:1.5}
+.article table td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.article a{font-weight:500}
+.meta{color:var(--muted);font-size:13px}
+.crumb{font-size:13.5px;margin-bottom:18px}
+.crumb a{text-decoration:none;font-weight:600}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.pager a{font-weight:600;text-decoration:none;color:var(--wine);font-size:14px;background:#fff;border:1px solid var(--line);
+  padding:11px 18px;border-radius:999px;transition:transform .16s,box-shadow .16s}
+.pager a:hover{transform:translateY(-2px);box-shadow:var(--sh-1)}
+
+/* ---------- testata pagina report ---------- */
+.report-head{position:relative;overflow:hidden;background:#1B1113;color:#fff;padding:0}
+.report-head .bg{position:absolute;inset:0;background-size:cover;background-position:center 45%;opacity:.34}
+.report-head:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(18,10,12,.94),rgba(26,14,18,.86) 58%,rgba(22,12,16,.96) 100%),
+             radial-gradient(760px 380px at 82% 12%,rgba(192,118,90,.22),transparent 70%)}
+.report-head .in{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:56px 24px 64px}
+.report-head .rh-crumb a{color:#E7CFC9;text-decoration:none;font-size:13px;font-weight:600}
+.report-head .rh-crumb a:hover{color:#fff}
+.report-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,58px);line-height:1.02;
+  letter-spacing:-.03em;margin:18px 0 0;color:#fff;max-width:900px;text-wrap:balance}
+.report-head .rh-area{display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:rgba(250,245,240,.94);
+  color:#2A1A1D;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;padding:6px 13px;border-radius:999px}
+.report-head .rh-meta{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:16px;color:#D9C2BC;font-size:13.5px}
+.report-main{max-width:920px;margin:-54px auto 0;padding:0 24px 90px;position:relative;z-index:3}
+.report-main .article{box-shadow:0 30px 70px -40px rgba(26,17,19,.5);border-radius:22px;padding:40px 46px}
+@media(max-width:720px){.report-main .article{padding:26px 20px}}
+
+/* ---------- archivio ---------- */
+.archbox{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:16px;overflow:hidden}
+.archbox summary{cursor:pointer;padding:17px 20px;font-weight:600;color:var(--ink);font-size:14.5px;list-style:none;
+  display:flex;align-items:center;gap:10px;user-select:none}
+.archbox summary::-webkit-details-marker{display:none}
+.archbox summary:before{content:"+";font-family:var(--mono);font-size:15px;color:var(--wine);width:18px;text-align:center;transition:transform .18s}
+.archbox[open] summary:before{content:"–"}
+.archbox summary:hover{background:#FCF7F3}
+.archbox .archbody{border-top:1px solid var(--line);padding:8px 20px 20px}
+.month{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:16px 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:6px 14px;font-size:13px;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.chip:hover{background:var(--sand-2);border-color:var(--clay);color:var(--wine);text-decoration:none}
+
+/* ---------- footer ---------- */
+footer{background:#17100F;color:#C9B4AF;padding:52px 24px 40px;font-size:13px;line-height:1.7}
+footer .in{max-width:var(--maxw);margin:0 auto}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;align-items:start}
+footer .fbrand{display:flex;flex-direction:column;gap:10px}
+footer .fbrand img{height:30px;width:auto;align-self:flex-start;opacity:.95}
+footer .fbrand p{color:#A9928D;max-width:340px}
+footer h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8E7974;margin-bottom:10px;font-weight:700}
+footer a{color:#EBD8D2;text-decoration:none;border-bottom:1px solid rgba(235,216,210,.25)}
+footer a:hover{color:#fff;border-color:#fff}
+footer .fnav{display:flex;flex-direction:column;gap:7px}
+footer .fine{border-top:1px solid rgba(255,255,255,.09);margin-top:34px;padding-top:18px;display:flex;
+  justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8E7974;font-size:12px}
+.views{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#B7A19C;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:6px 13px;margin-bottom:16px}
+
+/* ---------- directory fonti ---------- */
+.fhero{position:relative;overflow:hidden;background:#20151A center 38%/cover no-repeat;color:#fff;padding:64px 24px 0}
+.fhero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.92),rgba(28,14,18,.80) 55%,rgba(20,11,14,.97)),
+             radial-gradient(800px 420px at 80% 0%,rgba(47,91,76,.30),transparent 70%)}
+.fhero .in{max-width:var(--maxw);margin:0 auto;position:relative;z-index:2}
+.fhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.02;letter-spacing:-.028em;
+  margin:20px 0 12px;text-wrap:balance}
+.fhero p{color:#E7D3CD;font-size:16.5px;max-width:700px;line-height:1.6}
+.fhero .stats{margin-top:38px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:6px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s}
+.fcard:hover{transform:translateY(-3px);box-shadow:var(--sh-1);border-color:#DFCCC2}
+.frow{display:flex;gap:13px;padding:15px 16px 12px;align-items:flex-start}
+.ftxt{min-width:0}
+.ftxt h3,.fbody h3{font-size:15px;line-height:1.32;color:var(--ink);font-weight:650;margin-bottom:4px}
+.ftxt h3 a{text-decoration:none;color:inherit}
+.ftxt h3 a:hover{color:var(--wine)}
+.ftxt p{font-size:12.8px;color:var(--muted);line-height:1.48}
+.fbody{padding:0 16px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.fmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+.tagacc{font-size:9.5px;text-transform:uppercase;letter-spacing:.09em;padding:4px 9px;border-radius:999px;
+  background:#EAF1EC;color:#2F5B4C;font-weight:800}
+.tagcat{font-size:9.5px;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--sand-2);color:var(--wine);font-weight:800;letter-spacing:.05em}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 10px}
+.filters button{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;
+  font-size:12.8px;color:var(--ink-2);font-family:inherit;transition:background .14s,border-color .14s,color .14s}
+.filters button:hover{border-color:var(--clay)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.searchbox{width:100%;max-width:460px;padding:13px 20px;border:1px solid var(--line);border-radius:999px;font-size:14px;
+  font-family:inherit;background:#fff;margin:26px 0 4px;box-shadow:var(--sh-1)}
+.searchbox:focus{outline:none;border-color:var(--clay);box-shadow:0 0 0 4px rgba(192,118,90,.16)}
+.hidden{display:none !important}
+.cathead{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--ink);margin:40px 0 14px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.cathead span{font-family:var(--sans);font-size:12px;letter-spacing:.02em;color:var(--muted);font-weight:500}
+.wall{display:flex;gap:12px;overflow-x:auto;padding:6px 0 12px;margin:0;scrollbar-width:thin}
+.wall img{height:122px;width:auto;border-radius:12px;border:1px solid rgba(255,255,255,.18);flex:0 0 auto;opacity:.92;
+  transition:opacity .16s,transform .16s}
+.wall img:hover{opacity:1;transform:translateY(-2px)}
+/* monogrammi (dopo .chip per prevalere) */
+.frow .chip{width:44px;height:44px;border-radius:12px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:800;font-size:13.5px;letter-spacing:.03em;padding:0;box-shadow:inset 0 -14px 20px rgba(0,0,0,.14)}
+
+/* ---------- reveal ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+[data-rv]{animation:rise .62s cubic-bezier(.2,.7,.3,1) both}
+.kpi-card:nth-child(2){animation-delay:.04s}.kpi-card:nth-child(3){animation-delay:.08s}.kpi-card:nth-child(4){animation-delay:.12s}
+.kpi-card:nth-child(5){animation-delay:.16s}.kpi-card:nth-child(6){animation-delay:.20s}.kpi-card:nth-child(7){animation-delay:.24s}.kpi-card:nth-child(8){animation-delay:.28s}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-panel{max-width:460px}
+  .feature{grid-template-columns:minmax(0,1fr)}
+  .toc{position:static;order:-1;border-bottom:1px solid var(--line);padding-bottom:14px}
+  .cov{grid-template-columns:1fr}
+  .howto{grid-template-columns:1fr}
+  nav{order:3;width:100%;margin-left:0;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:6px 9px;white-space:nowrap}
+  .nav-cta{margin-left:auto}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  body{font-size:16px}
+  .topbar .in{padding:10px 18px;gap:12px}
+  .brand .wm{font-size:17px}
+  .hero h1{font-size:clamp(38px,10.5vw,46px)}
+  .hero{padding:52px 20px 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:16px 14px 18px 0}
+  .stat:nth-child(2){border-right:none}
+  main{padding:56px 20px 72px}
+  section{margin-bottom:64px}
+  .research{padding:30px 22px;border-radius:20px}
+  .card{padding:22px}
+  .grid{grid-template-columns:1fr}
+  .report-head .in{padding:40px 20px 52px}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+  .k-num{font-size:28px}
+  .sec-head{gap:10px}
+  footer .fgrid{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr}
+}
+/* ---------- livelli di accesso 2.0 ---------- */
+.gatelock{background:linear-gradient(180deg,#FFFDFB,#F7EEE7);border:1px solid var(--line);border-radius:20px;padding:34px 30px;text-align:center;margin-top:22px}
+.gatelock .gl-badge{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+  color:#fff;background:var(--wine);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+.gatelock h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+.gatelock p{font-size:15px;line-height:1.6;color:var(--body);max-width:54ch;margin:0 auto 18px}
+.gatelock .cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.gatelock .cta{background:var(--wine);color:#fff;box-shadow:0 14px 30px -16px rgba(110,31,43,.8)}
+.gatelock .cta:hover{background:#5A1622}
+.gatelock .ghost-cta{align-self:center;font-size:13.5px;font-weight:600;color:var(--wine);text-decoration:none;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.gatelock .ghost-cta:hover{border-color:var(--clay)}
+.gatelock .fine{font-size:12px;color:var(--muted);margin:0}
+.preview-card .lead{font-size:17px;line-height:1.6;color:var(--ink-2);margin:0 0 18px}
+.preview-card ul{margin:0;padding-left:20px}
+.preview-card li{margin:0 0 10px;color:var(--body);font-size:15px;line-height:1.6}
+.rcard .cover .lock-tag{position:absolute;left:14px;bottom:13px;color:#fff;background:rgba(110,31,43,.92);
+  font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;padding:5px 10px;border-radius:999px}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  [data-rv]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body><div class="progress" id="prog"></div><div class="topbar"><div class="in"><a class="brand" href="../index.html"><span class="mk">W</span><span class="wm">Wine <em>Insights</em></span></a><nav><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#archivio-storico">Storico</a><a href="fonti.html">Fonti</a><a href="../index.html#come-funziona">Metodo</a></nav><a class="nav-cta" href="../index.html#analisi">Report di oggi</a></div></div><script>(function(){var p=document.getElementById("prog");function up(){var h=document.documentElement;var m=(h.scrollHeight-h.clientHeight)||1;var y=h.scrollTop||document.body.scrollTop||0;if(p){p.style.transform="scaleX("+Math.min(1,Math.max(0,y/m))+")";}}up();addEventListener("scroll",up,{passive:true});addEventListener("resize",up);document.documentElement.classList.add("rv");var els=[].slice.call(document.querySelectorAll("[data-rv]"));if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in");});return;}setTimeout(function(){els.forEach(function(e){e.classList.add("in");});},1200);var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px",threshold:.04});els.forEach(function(e){io.observe(e);});})();</script><header class="report-head"><div class="bg" style="background-image:url(../assets/covers/c3.jpg?v=mx8ucdgi)"></div><div class="in"><div class="rh-crumb"><a href="../index.html">← Dashboard</a></div><span class="rh-area">Cina</span><h1>Report del 4 dicembre 2026</h1><div class="rh-meta"><span>Wine Insights · briefing quotidiano</span><span>13 min di lettura</span><span>Fonte primaria citata per ogni dato</span></div></div></header><main class="report-main"><div class="card article" data-rv><blockquote>Rotazione geografica di oggi: <strong>Cina</strong> (giorno 4 mod 10 → indice 4). Seconda area: <strong>la ricerca cinese letta sulle fonti primarie</strong>. <strong>Limiti di questa sessione</strong>: i dati doganali più recenti sono quelli di settembre 2026 (gennaio-settembre cumulato), letti attraverso due analisi indipendenti — Del Rey AWM e Wine Business Observer — che concordano sulle cifre; il quadro normativo viene da un'analisi di Dezan Shira (China Briefing), non da un testo regolamentare primario, e riporta il dazio MFN e le imposte interne così come sono applicati oggi; per la difesa il lavoro sulla *Lobesia botrana* è in early access su Scientific Reports: ho letto l'abstract esteso con tutti i parametri dichiarati, non il corpo completo, ed è l'unico caso di questa sessione. Non ho trovato conferma ufficiale di come si sia chiusa la scadenza di ottobre nei negoziati Ue-Cina: il tema resta dichiarato come aperto, non risolto.</blockquote>
+<h2 id="sintesi-esecutiva">Sintesi esecutiva</h2>
+<ul>
+<li><strong>Cina (1ª area): nei primi nove mesi il valore delle importazioni sale del 5,6% a 1,167 miliardi di dollari e il volume scende del 5,5% a 156,9 milioni di litri</strong> — il prezzo medio per litro arriva a 7,44 dollari, +11,7%: non è una ripresa, è un cambio di mix. Il mercato compra meno vino e lo paga di più, e questo sposta il punto di equilibrio dalla quantità alla posizione di prezzo.</li>
+<li><strong>Cina (1ª area): lo spumante è l'unica categoria cresciuta in volume e in valore, +27,4% e +31,6%, e l'Italia ne è diventata il primo fornitore per volume</strong> — 4,4 milioni di litri (+53,8%) contro 1,3 milioni della Francia, ma a 4,66 dollari al litro contro 30: l'Italia sta occupando lo spazio che il mercato lascia libero, non quello che la Francia difende.</li>
+<li><strong>Cina (1ª area): nel primo semestre l'export italiano di vino verso la Cina cresce del 19,8%, mentre l'export totale perde il 6,2%</strong> — è l'unico mercato in doppia cifra in un semestre in cui gli Stati Uniti arretrano del 14,1%: la Cina vale ancora poco in assoluto, ma è l'unico segnale di direzione opposta.</li>
+<li><strong>Cina (1ª area): l'Unione europea paga il 14% di dazio all'import, Australia, Nuova Zelanda, Cile, Georgia e dal 1° maggio 2026 il Sud Africa pagano zero</strong> — su una bottiglia da 10 dollari di valore doganale le tasse di frontiera sono 4,31 dollari per l'Ue e 2,56 per un partner con accordo di libero scambio: il 14% di svantaggio dichiarato diventa, a conti fatti, un divario di prezzo finale ben più largo.</li>
+<li><strong>Ricerca (2ª area): cinque lavori cinesi, cinque problemi concreti</strong> — il microbiota del suolo in un vigneto del karst del Guangxi, l'acido tartarico nello Hexi, la spettroscopia portatile per misurare zuccheri e acidità senza distruggere l'acino, il rischio climatico dei piccoli viticoltori del Liaoning letto attraverso l'esposizione digitale, e una diagnosi di tignoletta in 45 minuti con una striscia a flusso laterale.</li>
+<li><strong>Mercato (2ª area): chi vende in Cina non compete sul vino, compete sul vino più un'imposta composta</strong> — consumo 10%, Iva 13% e dazio che si sommano l'uno sull'altro fanno del prezzo di frontiera la variabile strategica, non il costo di produzione.</li>
+</ul>
+<h2 id="statistiche-dati">Statistiche &amp; dati</h2>
+<div class="tablewrap"><table><thead><tr><th>Indicatore</th><th>Valore</th><th>Variazione / Nota</th><th>Fonte</th></tr></thead><tbody><tr><td>Import di vino in Cina, gen-set 2026</td><td>1,167 mld $</td><td>+5,6% sull'anno prima (+61,9 mln $)</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Volume importato, gen-set 2026</td><td>156,9 mln l</td><td>−5,5% (−9 mln l)</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Valore medio all'import, gen-set 2026</td><td>7,44 $/l</td><td>+11,7% (+0,78 $)</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Vino bottiglia fermo, volume gen-set 2026</td><td>94,6 mln l</td><td>−10,8%; valore +5,7% a 1,0598 mld $</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Spumante importato, gen-set 2026</td><td>7,1 mln l</td><td>+27,4% in volume; +31,6% in valore (64,5 mln $)</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Spumante italiano in Cina, gen-set 2026</td><td>4,4 mln l</td><td>+53,8%; prezzo medio 4,66 $/l</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Spumante francese in Cina, gen-set 2026</td><td>1,3 mln l</td><td>+21,3%; prezzo medio 30 $/l</td><td><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur</a></td></tr><tr><td>Import di vino in Cina, settembre 2026</td><td>159 mln $</td><td>+61,41% sull'anno prima; volume 18,25 mln l (+24,64%)</td><td><a href="https://en.winesinfo.com/html/2026/10/189-89343.html" target="_blank" rel="noopener">WBO via Winesinfo</a></td></tr><tr><td>Export vino italiano in Cina, 1° semestre 2026</td><td>—</td><td>+19,8%; export totale −6,2% a 3,6 mld €</td><td><a href="https://www.italiaatavola.net/flash/wine/vino-italiano-usa-trascinano-giu-export-ma-cina-cresce-doppia-cifra/121325" target="_blank" rel="noopener">Uiv su dati Istat via Italia a Tavola</a></td></tr><tr><td>Dazio all'import di vino in bottiglia, Cina</td><td>14%</td><td>0% per Australia, Nuova Zelanda, Cile, Georgia, Sud Africa (dal 1/5/2026)</td><td><a href="https://www.china-briefing.com/news/exporting-wine-to-china-2026-market-access-strategy" target="_blank" rel="noopener">China Briefing/Dezan Shira</a></td></tr><tr><td>Tasse di frontiera su bottiglia da 10 $ CIF</td><td>4,31 $</td><td>contro 2,56 $ da origine con accordo di libero scambio</td><td><a href="https://www.china-briefing.com/news/exporting-wine-to-china-2026-market-access-strategy" target="_blank" rel="noopener">China Briefing/Dezan Shira</a></td></tr></tbody></table></div>
+<h2 id="notizie">Notizie</h2>
+<ul>
+<li><strong>CINA (1ª area): il valore delle importazioni risale del 5,6% ma il volume cala del 5,5%, e la differenza è tutta prezzo</strong> — nei primi nove mesi la Cina ha comprato circa 9 milioni di litri in meno e pagato 61,9 milioni di dollari in più. Il prezzo medio doganale sale a 7,44 dollari al litro, +11,7%. AWM avverte di non leggere il dato come un aumento generalizzato dei prezzi: è un cambio di composizione, con più peso dei vini a valore unitario alto. Per un esportatore la conseguenza è che la quota si difende sul posizionamento, non sul volume. (<a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur, 26/10/2026</a>)</li>
+<li><strong>CINA (1ª area): lo spumante è l'unica categoria che cresce in volume e in valore, e l'Italia la sta prendendo per volume</strong> — 7,1 milioni di litri (+27,4%) per 64,5 milioni di dollari (+31,6%), con un prezzo medio di 9,05 dollari al litro. Dentro questo dato, l'Italia spedisce 4,4 milioni di litri (+53,8%), circa 489.000 casse da nove litri, contro 1,3 milioni della Francia (+21,3%): ma il prezzo medio italiano è 4,66 dollari al litro e quello francese 30. Sono due mercati diversi dentro la stessa categoria, e l'Italia sta crescendo nella fascia che il consumatore cinese compra per bere, non per regalare. (<a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM via Vinetur, 26/10/2026</a>)</li>
+<li><strong>CINA (1ª area): settembre da 159 milioni di dollari, +61,41%, con la Francia a +89,51% — ma potrebbe essere stock, non domanda</strong> — il mese singolo è anomalo: 18,25 milioni di litri (+24,64%), prezzo medio a 8,72 dollari (+29,5%), e la Francia torna davanti all'Australia nel vino in bottiglia con 4,01 milioni di litri (+60,31%). Wine Business Observer attribuisce parte dell'impennata a ordini precauzionali degli importatori durante le tensioni commerciali con l'Ue, parzialmente rientrate ai primi di ottobre. Un mese così non fa tendenza, ma dice quanto il canale cinese sia sensibile alle aspettative regolatorie. (<a href="https://en.winesinfo.com/html/2026/10/189-89343.html" target="_blank" rel="noopener">WBO via Winesinfo, 22/10/2026</a>)</li>
+<li><strong>CINA (1ª area): l'export italiano cresce del 19,8% nel semestre, unico mercato a doppia cifra</strong> — mentre l'export vinicolo italiano perde il 6,2% a poco più di 3,6 miliardi di euro e i volumi il 4%, con gli Stati Uniti a −14,1% (849 milioni) e il prezzo medio in calo del 2,3%, la Cina è il segnale in controtendenza. Uiv legge il semestre come arretramento strutturale della domanda globale; il dato cinese va però pesato sul valore assoluto, che resta piccolo rispetto ai mercati storici, e sul fatto che l'Italia ci arriva quasi solo con le bollicine. (<a href="https://www.italiaatavola.net/flash/wine/vino-italiano-usa-trascinano-giu-export-ma-cina-cresce-doppia-cifra/121325" target="_blank" rel="noopener">Uiv su dati Istat via Italia a Tavola, 2026</a>)</li>
+<li><strong>CINA (1ª area): il dazio da solo non spiega nulla, ma il dazio più le imposte interne spiega quasi tutto</strong> — l'Ue paga il 14% di dazio Mfn sul vino in bottiglia (20% sfuso), mentre Australia (dazi antidumping rimossi il 29 marzo 2024), Nuova Zelanda, Cile e Georgia entrano a zero e il Sud Africa a zero dal 1° maggio 2026 con un accordo ponte biennale. Su ogni bottiglia si sommano poi l'imposta sui consumi del 10% e l'Iva del 13%, calcolate in cascata. Il controesempio che smonta ogni automatismo: nel 2025 il vino cileno, che entra senza dazio, ha perso il 30% in valore, mentre il vino tedesco, che paga tutto, è cresciuto dell'11% in volume. (<a href="https://www.china-briefing.com/news/exporting-wine-to-china-2026-market-access-strategy" target="_blank" rel="noopener">China Briefing/Dezan Shira, 2026</a>)</li>
+</ul>
+<h2 id="ricerca-innovazione">Ricerca &amp; Innovazione</h2>
+<ul>
+<li><strong>Suolo: nel karst del Guangxi la rizosfera cambia con il fenologico, e il momento del germogliamento è quello che conta</strong> — *Vitis quinquangularis*, vitigno da vino tollerante a caldo e umidità, copre circa 6.000 ettari in Guangxi; lo studio ha campionato la rizosfera di cinque viti per sei stadi fenologici (30 campioni compositi) con sequenziamento 16S/ITS, metabolomica non target e isolamento colturale. I funghi sono dominati da Ascomycota (72,4-86,7%), i batteri da Pseudomonadota (25,7-48,7%), Actinomycetota (15,2-19,6%) e Acidobacteriota (9,3-18,9%); azoto disponibile e pH sono i fattori più associati alla composizione fungina. L'isolamento ha restituito 832 ceppi batterici, 17 dei quali selezionati come candidati promotori della crescita, incluso un *Leclercia* che il sequenziamento non aveva identificato a livello di genere: la coltura in piastra vede cose che il Dna ambientale non vede. (<a href="https://www.mdpi.com/2076-2607/14/12/2825" target="_blank" rel="noopener">Microorganisms, 03/12/2026 — open access</a>)</li>
+<li><strong>Difesa: la tignoletta si riconosce in 45 minuti con una striscia, senza laboratorio</strong> — *Lobesia botrana* è arrivata in Cina nel 2014 ed è ormai un fitofago invasivo su vite e fruttiferi; riconoscerla allo stadio larvale è difficile, e la confusione con altri quattro lepidotteri degli orchard è il rischio operativo. Il saggio sviluppato all'Università Agraria dello Xinjiang combina amplificazione isotermica RPA, CRISPR/Cas12a e lettura su striscia a flusso laterale: limite di rilevamento 1×10⁻³ ng/µL di Dna genomico, temperatura di lavoro 37-38 °C, quindi senza termociclatore, e tempo totale campione-risultato di circa 45 minuti con estrazione rapida in campo. La validazione ha coperto uova, larve dal primo al quinto stadio, pupe e adulti di provenienze diverse. (<a href="https://www.nature.com/articles/s41598-026-79505-y" target="_blank" rel="noopener">Scientific Reports, 17/11/2026 — open access, early access</a>)</li>
+<li><strong>Clima: per i piccoli viticoltori del Liaoning l'informazione digitale aiuta, ma solo fino a un certo punto</strong> — 1.205 viticoltori intervistati in un'area a clima freddo, dove i rischi sono gelo, grandine e danni da freddo invernale. L'esposizione all'informazione digitale aumenta la resilienza economica, ma la relazione è non lineare: superata la soglia di 0,351 l'effetto marginale comincia a calare. Il meccanismo è doppio: da un lato l'informazione "abilita" (b = 0,313 verso la capacità di reagire, che a sua volta vale b = 0,128 sulla resilienza), dall'altro costruisce una "camera d'eco" informativa (b = 0,118) che ha effetto negativo (−0,047). Il dato utile per chi fa comunicazione tecnica è che la quantità di messaggi non è la variabile: oltre una certa densità, il ritorno diminuisce. (<a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1948095/full" target="_blank" rel="noopener">Frontiers in Plant Science, 26/11/2026 — open access</a>)</li>
+<li><strong>Enologia: l'acido tartarico nello Hexi si forma presto e poi si diluisce, e il genoma lo dice gene per gene</strong> — nello Hexi Corridor, deserto arido del Gansu con forte escursione termica, l''Italian Riesling' è la base dei Bianchi e dei vini di ghiaccio. Su bacche campionate a 25, 30, 45, 60, 75, 90 e 105 giorni dall'antesi, l'acido tartarico scende da 16,18 a 13,78 mg/g fino a 45 giorni, crolla a 7,21 mg/g a 60 giorni e risale leggermente a 7,95 mg/g alla maturità: la curva non è una degradazione, è una diluizione per crescita della bacca. Il picco giornaliero, 17,18 mg/g alle 13:00, conferma il legame con la radiazione. Il confronto trascrittomico tra inizio accrescimento e maturità ha prodotto 10.192 geni differenzialmente espressi e 43 candidati legati all'accumulo di tartarico, con arricchimento in metabolismo del carbonio e dell'ascorbato. (<a href="https://www.mdpi.com/2223-7747/15/23/3764" target="_blank" rel="noopener">Plants, 01/12/2026 — open access</a>)</li>
+<li><strong>Tecnologia: la spettroscopia misura zuccheri e acidità senza toccare l'acino, ma i modelli non si trasferiscono</strong> — la rassegna cinese ordina la materia in due famiglie: spettroscopia a punto singolo, portatile ed economica, e imaging iperspettrale, che aggiunge la dimensione spaziale. Il punto critico non è la tecnologia ma la validazione: gli R² e gli RMSE pubblicati non sono comparabili tra studi perché dipendono da numerosità, vitigni, disegno di validazione e unità di misura, e un RMSE basso può riflettere un intervallo di campioni stretto invece di un modello migliore. L'esempio citato è un modello convoluzionale testato su vitigni e annate diverse, con RMSEP di 1,118 e 1,085 °Brix per gli zuccheri e 0,199 e 0,183 per il pH, dove il transfer learning ha migliorato la generalizzazione. I colli di bottiglia dichiarati restano tre: trasferibilità dei modelli, interferenza ambientale in campo e standardizzazione dei dispositivi miniaturizzati. (<a href="https://www.mdpi.com/2311-7524/12/12/1527" target="_blank" rel="noopener">Horticulturae, 03/12/2026 — open access</a>)</li>
+</ul>
+<h2 id="conoscenza-enologica-del-giorno">Conoscenza enologica del giorno</h2>
+<p><strong>Quanto costa davvero una bottiglia italiana in Cina (e perché il dazio è solo il primo dei tre conti)</strong></p>
+<p>Quando si parla di accesso al mercato cinese si citano sempre i dazi, e quasi mai le imposte che si applicano dopo. È un errore di aritmetica che costa più del dazio stesso, perché in Cina le tasse di frontiera non si sommano: si compongono.</p>
+<p>Il meccanismo, sui numeri di oggi. Il vino in bottiglia paga un dazio del 14% sul valore doganale, cioè Cif, costo assicurazione e nolo. Su quel valore maggiorato si applica l'imposta sui consumi del 10%, calcolata però con la formula dell'imposta sul valore aggiunto, quindi dividendo per 0,9: su una bottiglia da 10 dollari il dazio porta a 11,40 e l'imposta sui consumi a 1,27. Poi arriva l'Iva del 13%, che si applica sulla somma di valore doganale, dazio e imposta sui consumi: 12,67 per 13%, cioè 1,65. Totale tasse di frontiera: 4,31 dollari su 10 di valore, il 43,1%. Per un'origine con accordo di libero scambio il dazio è zero e le altre due imposte restano, ma calcolate su una base più bassa: 2,56 dollari, il 25,6%.</p>
+<p>La differenza reale non è quindi il 14% che si legge nei comunicati: è il 17,5% di tasse in più sul costo di frontiera, che diventa il 14% sul costo sdoganato (14,31 contro 12,56) e poi si diluisce, o si amplifica, lungo la filiera. Se il distributore lavora con un ricarico percentuale sul costo sdoganato, il divario si conserva in proporzione fino allo scaffale; se lavora con un margine in valore assoluto, il divario si comprime. È esattamente il motivo per cui due vini con lo stesso prezzo di cantina possono arrivare al consumatore cinese a prezzi che non hanno relazione tra loro.</p>
+<p>Questo spiega anche perché l'Italia cresce nelle bollicine a 4,66 dollari al litro mentre la Francia vende a 30. Non è che l'Italia venda meglio: è che nel segmento dove il prezzo di frontiera conta, un Prosecco a 4-5 dollari al litro può stare sotto la soglia psicologica dei 100 renminbi al dettaglio, che secondo le rilevazioni di mercato è dove si concentra la volumetria (Sam's Club vende soprattutto sotto i 100 renminbi, la fascia 50-200 è la più richiesta). Uno Champagne a 30 dollari al litro di valore doganale, dopo la cascata di imposte e i margini, vive in un'altra economia.</p>
+<p>Il controesempio che tiene onesto il ragionamento è il Cile: entra a dazio zero e nel 2025 ha perso il 30% in valore. Il dazio è una condizione, non una spiegazione. Ma è una condizione che l'Italia paga per intero, e che conviene mettere nel conto quando si costruisce il prezzo di listino per il mercato cinese, invece di scoprirla sul conto doganale.</p>
+<h2 id="fonti">Fonti</h2>
+<ul>
+<li><a href="https://www.vinetur.com/en/20261026109754/china-spent-more-on-imported-wine-despite-lower-volumes-through-september.html" target="_blank" rel="noopener">AWM (Del Rey Analysts of Wine Markets) via Vinetur — Cina: import di vino gen-set 2026 (26/10/2026)</a></li>
+<li><a href="https://en.winesinfo.com/html/2026/10/189-89343.html" target="_blank" rel="noopener">Wine Business Observer via Winesinfo — import cinesi di settembre 2026 (22/10/2026)</a></li>
+<li><a href="https://www.italiaatavola.net/flash/wine/vino-italiano-usa-trascinano-giu-export-ma-cina-cresce-doppia-cifra/121325" target="_blank" rel="noopener">Uiv su dati Istat via Italia a Tavola — export vino italiano, 1° semestre 2026</a></li>
+<li><a href="https://www.china-briefing.com/news/exporting-wine-to-china-2026-market-access-strategy" target="_blank" rel="noopener">China Briefing (Dezan Shira &amp; Associates) — Exporting Wine to China in 2026: market access and strategy</a></li>
+<li><a href="https://www.mdpi.com/2076-2607/14/12/2825" target="_blank" rel="noopener">Microorganisms — Rhizosphere of *Vitis quinquangularis* in subtropical karst, Guangxi (03/12/2026)</a></li>
+<li><a href="https://www.nature.com/articles/s41598-026-79505-y" target="_blank" rel="noopener">Scientific Reports — RPA-CRISPR/Cas12a-LFD detection of *Lobesia botrana* (17/11/2026)</a></li>
+<li><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1948095/full" target="_blank" rel="noopener">Frontiers in Plant Science — Digital information exposure and economic resilience of smallholder grape farmers, Liaoning (26/11/2026)</a></li>
+<li><a href="https://www.mdpi.com/2223-7747/15/23/3764" target="_blank" rel="noopener">Plants — Tartaric acid metabolism in 'Italian Riesling' berries, Hexi Corridor (01/12/2026)</a></li>
+<li><a href="https://www.mdpi.com/2311-7524/12/12/1527" target="_blank" rel="noopener">Horticulturae — Spectroscopy for non-destructive grape quality detection (03/12/2026)</a></li>
+</ul></div><div class="pager"><span></span><a href="2026-12-01.html">Più vecchio (1 dicembre 2026) →</a></div></main><footer><div class="in"><div class="fgrid"><div class="fbrand"><img src="../assets/logo-wine-insights-white.png" alt="Wine Insights — Data. Knowledge. Better Decisions."><p>Business intelligence quotidiana sul vino: statistiche di settore, notizie, ricerca scientifica e innovazione in viticoltura ed enologia. Un progetto di <strong>Alberto Cugnetto PhD</strong> con <strong>AutoClaw</strong>.</p><div class="views"><span id="view-count">…</span> visualizzazioni</div><script>(function () {var el = document.getElementById("view-count");if (!el) return;var url = "https://abacus.jasoncameron.dev/hit/wine-insights-site/total";var done = false;function show(n, note) { el.textContent = Number(n).toLocaleString("it-IT") + (note ? " " + note : ""); }function fallback() { if (done) return; done = true; var loc = 0; try { loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10); } catch (e) {} show(loc, "(questo dispositivo)"); }try { var loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10) + 1; localStorage.setItem("wiLocalViews", String(loc)); } catch (e) {}try { var xhr = new XMLHttpRequest(); xhr.open("GET", url); xhr.responseType = "json";xhr.onload = function () { if (xhr.status === 200 && xhr.response && typeof xhr.response.value === "number") { done = true; show(xhr.response.value); } else { fallback(); } };xhr.onerror = fallback; xhr.send(); } catch (e) { fallback(); }try { fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); }).then(function (g) {var cc = (g.country_code || "").toUpperCase();var list = ["IT","US","FR","DE","GB","CH","ES","PT","AT","BE","NL","LU","BR","AR","CL","MX","CA","AU","NZ","ZA","CN","JP","IN","KR"];var key = (cc && list.indexOf(cc) >= 0) ? "geo-" + cc : "geo-ALTRO";var x = new XMLHttpRequest(); x.open("GET", "https://abacus.jasoncameron.dev/hit/wine-insights-geo/" + key); x.send();}).catch(function () {}); } catch (e) {}})();</script></div><div><h4>Naviga</h4><div class="fnav"><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca scientifica</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#come-funziona">Come funziona</a></div></div><div><h4>Fonti &amp; rete</h4><div class="fnav"><a href="../fonti.html">Directory delle fonti</a><a href="https://growine.it/" target="_blank" rel="noopener">GROWINE — Wine Consulting</a><a href="https://www.linkedin.com/in/alberto-cugnetto-ph-d-03aa3418/" target="_blank" rel="noopener">LinkedIn</a></div></div></div><div class="fine"><span>Contenuti generati automaticamente da ricerche web: verificare i dati numerici sulle fonti originali prima di decisioni commerciali o pubblicazioni.</span><span>Aggiornato il 4 dicembre 2026 alle ore 11:28 · Europe/Rome</span></div></div></footer></body></html>
