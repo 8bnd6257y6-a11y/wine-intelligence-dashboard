@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Insights — Report del 18 dicembre 2026</title>
+<meta name="description" content="Report Wine Insights del 18 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta name="theme-color" content="#17100F">
+<meta property="og:title" content="Wine Insights — Report del 18 dicembre 2026">
+<meta property="og:description" content="Report Wine Insights del 18 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1113; --ink-2:#3A2C2E; --body:#403235; --muted:#7C6669;
+  --wine:#6E1F2B; --wine-2:#8E3A46; --clay:#C0765A; --clay-2:#D89B7E;
+  --sand:#FAF5F0; --sand-2:#F4EAE2; --paper:#FFFFFF; --line:#E8DAD1;
+  --sage:#2F5B4C; --gold:#BE9A46;
+  --maxw:1180px; --r:18px;
+  --serif:'Fraunces',ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
+  --sh-1:0 1px 2px rgba(26,17,19,.04),0 8px 24px -12px rgba(26,17,19,.14);
+  --sh-2:0 2px 6px rgba(26,17,19,.05),0 26px 50px -24px rgba(26,17,19,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--sand);color:var(--body);line-height:1.65;font-size:16.5px;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-feature-settings:"kern" 1,"liga" 1}
+img{max-width:100%}
+a{color:var(--wine);text-underline-offset:.18em;text-decoration-thickness:1px}
+::selection{background:#E8C9BE;color:var(--ink)}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4px}
+
+/* ---------- barra di avanzamento + topbar ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,var(--wine),var(--clay) 70%,var(--gold));z-index:60;transition:transform .1s linear}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(250,245,240,.82);
+  backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(232,218,209,.9)}
+.topbar .in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:22px;padding:12px 24px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
+.brand .mk{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;color:#fff;font-size:15px;
+  font-family:var(--serif);font-weight:600;background:linear-gradient(145deg,var(--wine-2),var(--wine) 70%,#4A1420);
+  box-shadow:inset 0 -8px 14px rgba(0,0,0,.22),0 4px 10px -6px rgba(110,31,43,.7)}
+.brand .wm{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.brand .wm em{font-style:italic;color:var(--wine)}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--ink-2);text-decoration:none;font-size:13.5px;font-weight:500;padding:7px 11px;border-radius:9px;
+  transition:background .16s,color .16s}
+nav a:hover{background:var(--sand-2);color:var(--wine)}
+.nav-cta{flex:0 0 auto;text-decoration:none;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#fff;
+  background:var(--ink);padding:9px 15px;border-radius:999px;transition:background .16s,transform .16s}
+.nav-cta:hover{background:var(--wine);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#20151A;color:#fff;padding:76px 24px 0}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 42%;opacity:.42;
+  transform:scale(1.04);filter:saturate(.92)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.90) 0%,rgba(28,14,18,.80) 45%,rgba(20,11,14,.96) 100%),
+             radial-gradient(900px 460px at 78% 8%,rgba(192,118,90,.28),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.30;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:3px 3px;mix-blend-mode:overlay}
+.hero .in{position:relative;z-index:3;max-width:var(--maxw);margin:0 auto}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.20);padding:7px 14px;border-radius:999px;font-size:12.5px;
+  letter-spacing:.04em;color:#F6E6E1;font-weight:500;text-transform:uppercase}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:var(--clay-2);box-shadow:0 0 0 3px rgba(216,155,126,.25);
+  animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,74px);line-height:.98;
+  letter-spacing:-.028em;margin:22px 0 0;color:#fff;text-wrap:balance}
+.hero h1 em{font-style:italic;color:#F0C9B6;font-weight:300}
+.hero .deck{color:#EBD8D2;font-size:17.5px;line-height:1.62;max-width:520px;margin:20px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--sand);color:var(--ink);text-decoration:none;
+  font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  box-shadow:0 10px 28px -14px rgba(0,0,0,.7)}
+.cta span{transition:transform .18s}
+.cta:hover{transform:translateY(-2px);background:#fff}
+.cta:hover span{transform:translateX(3px)}
+.cta-ghost{display:inline-flex;align-items:center;gap:8px;color:#F2DFD9;text-decoration:none;font-size:14px;font-weight:500;
+  padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.26);transition:background .18s,border-color .18s}
+.cta-ghost:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:30px;font-size:13.5px;color:#D9C2BC}
+.meta-row .author{color:#fff;font-weight:600}
+.meta-row a{color:#F3E3E4;text-decoration:none;border-bottom:1px solid rgba(243,227,228,.35);padding-bottom:1px}
+.meta-row a:hover{border-color:#F3E3E4}
+.meta-row .sep{width:1px;height:14px;background:rgba(255,255,255,.22)}
+.growine{display:flex;align-items:center;gap:9px}
+.growine-logo{height:22px;width:auto;display:block;opacity:.92}
+.growine-link{display:inline-flex;align-items:center}
+.growine-link:hover{opacity:.75}
+/* pannello report in hero */
+.hero-panel{position:relative;background:rgba(255,252,250,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:14px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.85);display:flex;flex-direction:column;gap:12px}
+.hp-top{display:flex;justify-content:space-between;align-items:center;padding:2px 6px 0;font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#E4CBC5;font-weight:600}
+.hp-cover{position:relative;height:158px;border-radius:14px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.hp-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.55))}
+.hp-area{position:absolute;left:12px;bottom:11px;z-index:2;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  font-weight:700;color:#2A1A1D;background:rgba(250,245,240,.94);padding:5px 11px;border-radius:999px}
+.hp-list{list-style:none;padding:0 4px;display:flex;flex-direction:column;gap:9px}
+.hp-list li{position:relative;padding-left:15px;font-size:13.2px;line-height:1.45;color:#EFDCD6}
+.hp-list li:before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--clay-2)}
+.hp-link{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#fff;font-size:13.5px;
+  font-weight:600;padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.12);transition:background .18s}
+.hp-link:hover{background:rgba(255,255,255,.20)}
+/* strip numeri */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:46px;border-top:1px solid rgba(255,255,255,.16);position:relative;z-index:3}
+.stat{padding:22px 22px 26px 0;border-right:1px solid rgba(255,255,255,.10)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1;color:#fff;letter-spacing:-.02em}
+.stat span{display:block;margin-top:7px;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#D3BAB4;font-weight:500}
+.notice{background:rgba(190,154,70,.14);border:1px solid rgba(190,154,70,.45);color:#F4E2BC;padding:10px 16px;
+  border-radius:12px;display:inline-block;margin-top:18px;font-size:13.5px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- marquee titoli ---------- */
+.marquee{background:#160E11;color:#E9D6D0;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.07)}
+.marquee .track{display:flex;gap:0;width:max-content;animation:marq 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:14px;padding:13px 26px;font-size:13px;white-space:nowrap;color:#E2CCC6}
+.marquee span:after{content:"✦";color:var(--clay);font-size:11px;margin-left:8px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- layout ---------- */
+main{max-width:var(--maxw);margin:0 auto;padding:76px 24px 96px}
+section{margin-bottom:88px;scroll-margin-top:88px}
+.overline{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.20em;text-transform:uppercase;
+  color:var(--wine);font-weight:700}
+.overline .n{font-family:var(--mono);font-size:11px;letter-spacing:0;color:var(--muted);border:1px solid var(--line);
+  border-radius:6px;padding:2px 6px;background:#fff}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:12px 0 26px;flex-wrap:wrap}
+h2.sec{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,40px);line-height:1.06;
+  letter-spacing:-.02em;color:var(--ink);margin:0;text-wrap:balance}
+.sec-head .lead{font-size:15px;color:var(--muted);max-width:420px;line-height:1.55}
+.sec-head .lead a{font-weight:600}
+
+/* ---------- card generica ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--sh-1)}
+.tablewrap{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+th{background:var(--sand-2);color:var(--ink);text-align:left;padding:11px 14px;font-size:11px;text-transform:uppercase;
+  letter-spacing:.11em;font-weight:700;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid #F1E6DF;vertical-align:top;color:var(--body)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#FCF7F3}
+td strong{color:var(--ink);font-variant-numeric:tabular-nums}
+table.compact{font-size:12.5px}
+table.compact th,table.compact td{padding:7px 10px}
+
+/* ---------- report in evidenza ---------- */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:start}
+.feature>*{min-width:0}
+.feature .article{box-shadow:var(--sh-2)}
+.toc{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
+.toc .toc-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.toc ol{list-style:none;counter-reset:t;display:flex;flex-direction:column;gap:2px;margin:0}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:10px;text-decoration:none;color:var(--ink-2);font-size:13.5px;padding:8px 10px;border-radius:9px;line-height:1.35}
+.toc a:before{content:counter(t,decimal-leading-zero);font-family:var(--mono);font-size:10.5px;color:var(--clay);padding-top:2px}
+.toc a:hover{background:#fff;color:var(--wine)}
+.toc .toc-meta{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+/* ---------- griglia report ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:22px}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden;display:flex;
+  flex-direction:column;gap:0;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s;box-shadow:var(--sh-1)}
+.rcard:hover{transform:translateY(-5px);box-shadow:var(--sh-2)}
+.rcard .cover{position:relative;height:172px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.rcard .cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.02),rgba(20,11,14,.62));
+  transition:opacity .22s}
+.rcard:hover .cover:before{opacity:.85}
+.rcard .cover .cc{position:absolute;inset:0}
+.rcard .cover .tag{position:absolute;left:14px;top:13px;color:#2A1A1D;background:rgba(250,245,240,.94);
+  font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:5px 11px;border-radius:999px}
+.rcard .cover .dd{position:absolute;left:16px;bottom:12px;color:#fff;font-family:var(--serif);font-size:26px;letter-spacing:-.02em;line-height:1}
+.rcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.rcard .date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rcard ul{margin:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.rcard li{position:relative;padding-left:14px;font-size:13.8px;color:var(--ink-2);line-height:1.48}
+.rcard li:before{content:"";position:absolute;left:0;top:.6em;width:5px;height:1px;background:var(--clay);border-radius:2px}
+.rcard a.more{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;text-decoration:none;color:var(--wine);
+  display:inline-flex;align-items:center;gap:6px}
+.rcard a.more:hover{gap:10px;transition:gap .18s}
+.count-note{font-size:13px;color:var(--muted);margin-top:20px}
+
+/* ---------- KPI cards ---------- */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:14px}
+.kpi-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px 15px;display:flex;
+  flex-direction:column;gap:8px;transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden}
+.kpi-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--clay);opacity:.55}
+.kpi-card:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
+.k-top{display:flex;justify-content:space-between;gap:8px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);font-weight:700}
+.k-num{font-family:var(--serif);font-size:clamp(26px,2.3vw,32px);line-height:1;letter-spacing:-.025em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.k-num.neg{color:#9A3B34}
+.k-num.pos{color:var(--sage)}
+.k-unit{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+.k-lab{font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.k-lab b{font-weight:600;color:var(--ink)}
+
+/* ---------- copertura geografica ---------- */
+.cov{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:4px}
+.cov-row{display:grid;grid-template-columns:104px 1fr 32px;align-items:center;gap:12px}
+.cov-row .nm{font-size:13px;font-weight:600;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cov-bar{height:8px;border-radius:999px;background:var(--sand-2);overflow:hidden}
+.cov-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--wine),var(--clay));
+  transform-origin:0 50%;animation:grow .9s cubic-bezier(.2,.7,.3,1) both}
+.cov-row .vl{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ---------- banda ricerca ---------- */
+.research{background:#17100F;color:#F3E3DD;border-radius:26px;padding:44px 44px 40px;position:relative;overflow:hidden}
+.research:before{content:"";position:absolute;inset:0;background:radial-gradient(680px 320px at 88% -10%,rgba(192,118,90,.26),transparent 65%),
+  radial-gradient(520px 300px at 5% 110%,rgba(47,91,76,.30),transparent 70%);pointer-events:none}
+.research .overline{color:var(--clay-2);position:relative}
+.research h2.sec{color:#fff;position:relative}
+.research .lead{color:#CDB6B0;position:relative}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px;position:relative}
+.res-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 19px;
+  display:flex;flex-direction:column;gap:9px;transition:background .2s,transform .2s}
+.res-card:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}
+.res-badge{align-self:flex-start;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#0F2E25;
+  background:#8FC6B1;padding:4px 9px;border-radius:999px}
+.res-card h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25;color:#fff;letter-spacing:-.01em}
+.res-card p{font-size:13px;line-height:1.5;color:#D3BDB7}
+.res-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:4px}
+.res-foot span{font-size:11px;color:#9C8883;letter-spacing:.06em;text-transform:uppercase}
+.res-card a{font-size:12.5px;font-weight:700;color:#F0C9B6;text-decoration:none}
+.res-card a:hover{text-decoration:underline}
+
+/* ---------- directory in home ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:14px;margin-top:8px}
+.tile{position:relative;height:196px;border-radius:18px;overflow:hidden;background:var(--wine) center/cover no-repeat;display:block;text-decoration:none}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.78));
+  transition:opacity .2s}
+.tile:hover:before{opacity:.86}
+.tile .ov{position:absolute;inset:0}
+.tile .lb{position:absolute;left:16px;right:16px;bottom:15px;color:#fff;font-family:var(--serif);font-weight:400;
+  font-size:20px;line-height:1.2;z-index:2;letter-spacing:-.01em}
+.tile .lb small{display:block;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:#EBCFC7;margin-top:5px}
+
+/* ---------- come funziona ---------- */
+.howto{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center}
+.howto img{width:100%;border:1px solid var(--line);border-radius:16px;background:#fff}
+.howto ul{margin:14px 0 0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.howto li{position:relative;padding-left:20px;font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.howto li:before{content:"→";position:absolute;left:0;top:0;color:var(--clay);font-size:13px}
+.note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
+
+/* ---------- articolo ---------- */
+.article h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,40px);color:var(--ink);margin:8px 0 6px;letter-spacing:-.02em}
+.article h2{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.5vw,28px);color:var(--ink);letter-spacing:-.015em;
+  padding-left:0;border-left:none;margin:40px 0 14px;display:flex;align-items:baseline;gap:12px}
+.article h2:before{content:"";width:22px;height:2px;background:var(--clay);border-radius:2px;flex:0 0 auto;transform:translateY(-6px)}
+.article h3{font-size:18px;font-weight:700;margin:26px 0 8px;color:var(--ink);line-height:1.35}
+.article p{margin:12px 0;font-size:16.8px;line-height:1.78;color:var(--body)}
+.article ul,.article ol{margin:12px 0 14px;padding-left:0;list-style:none}
+.article ul li{position:relative;padding-left:20px;margin:11px 0;font-size:16.3px;line-height:1.72}
+.article ul li:before{content:"";position:absolute;left:2px;top:.75em;width:6px;height:6px;border-radius:50%;
+  background:var(--clay);opacity:.85}
+.article ol{counter-reset:a;padding-left:0}
+.article ol li{position:relative;padding-left:26px;margin:11px 0;counter-increment:a}
+.article ol li:before{content:counter(a);position:absolute;left:0;top:.1em;font-family:var(--mono);font-size:11px;color:var(--clay)}
+.article blockquote{background:var(--sand-2);border-left:3px solid var(--clay);padding:16px 20px;border-radius:0 14px 14px 0;
+  color:var(--ink-2);margin:20px 0;font-size:15.5px;font-style:italic;font-family:var(--serif)}
+.article hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+.article code{background:var(--sand-2);border-radius:6px;padding:1px 6px;font-size:.88em;font-family:var(--mono)}
+.article pre{background:#221719;color:#F5E4DE;border-radius:14px;padding:18px;overflow-x:auto;margin:16px 0}
+.article pre code{background:none;color:inherit}
+.article strong{color:var(--ink);font-weight:650}
+.article table{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.6px}
+.article .tablewrap{margin:18px 0}
+.article td{font-size:13.6px;line-height:1.5}
+.article table td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.article a{font-weight:500}
+.meta{color:var(--muted);font-size:13px}
+.crumb{font-size:13.5px;margin-bottom:18px}
+.crumb a{text-decoration:none;font-weight:600}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.pager a{font-weight:600;text-decoration:none;color:var(--wine);font-size:14px;background:#fff;border:1px solid var(--line);
+  padding:11px 18px;border-radius:999px;transition:transform .16s,box-shadow .16s}
+.pager a:hover{transform:translateY(-2px);box-shadow:var(--sh-1)}
+
+/* ---------- testata pagina report ---------- */
+.report-head{position:relative;overflow:hidden;background:#1B1113;color:#fff;padding:0}
+.report-head .bg{position:absolute;inset:0;background-size:cover;background-position:center 45%;opacity:.34}
+.report-head:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(18,10,12,.94),rgba(26,14,18,.86) 58%,rgba(22,12,16,.96) 100%),
+             radial-gradient(760px 380px at 82% 12%,rgba(192,118,90,.22),transparent 70%)}
+.report-head .in{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:56px 24px 64px}
+.report-head .rh-crumb a{color:#E7CFC9;text-decoration:none;font-size:13px;font-weight:600}
+.report-head .rh-crumb a:hover{color:#fff}
+.report-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,58px);line-height:1.02;
+  letter-spacing:-.03em;margin:18px 0 0;color:#fff;max-width:900px;text-wrap:balance}
+.report-head .rh-area{display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:rgba(250,245,240,.94);
+  color:#2A1A1D;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;padding:6px 13px;border-radius:999px}
+.report-head .rh-meta{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:16px;color:#D9C2BC;font-size:13.5px}
+.report-main{max-width:920px;margin:-54px auto 0;padding:0 24px 90px;position:relative;z-index:3}
+.report-main .article{box-shadow:0 30px 70px -40px rgba(26,17,19,.5);border-radius:22px;padding:40px 46px}
+@media(max-width:720px){.report-main .article{padding:26px 20px}}
+
+/* ---------- archivio ---------- */
+.archbox{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:16px;overflow:hidden}
+.archbox summary{cursor:pointer;padding:17px 20px;font-weight:600;color:var(--ink);font-size:14.5px;list-style:none;
+  display:flex;align-items:center;gap:10px;user-select:none}
+.archbox summary::-webkit-details-marker{display:none}
+.archbox summary:before{content:"+";font-family:var(--mono);font-size:15px;color:var(--wine);width:18px;text-align:center;transition:transform .18s}
+.archbox[open] summary:before{content:"–"}
+.archbox summary:hover{background:#FCF7F3}
+.archbox .archbody{border-top:1px solid var(--line);padding:8px 20px 20px}
+.month{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:16px 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:6px 14px;font-size:13px;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.chip:hover{background:var(--sand-2);border-color:var(--clay);color:var(--wine);text-decoration:none}
+
+/* ---------- footer ---------- */
+footer{background:#17100F;color:#C9B4AF;padding:52px 24px 40px;font-size:13px;line-height:1.7}
+footer .in{max-width:var(--maxw);margin:0 auto}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;align-items:start}
+footer .fbrand{display:flex;flex-direction:column;gap:10px}
+footer .fbrand img{height:30px;width:auto;align-self:flex-start;opacity:.95}
+footer .fbrand p{color:#A9928D;max-width:340px}
+footer h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8E7974;margin-bottom:10px;font-weight:700}
+footer a{color:#EBD8D2;text-decoration:none;border-bottom:1px solid rgba(235,216,210,.25)}
+footer a:hover{color:#fff;border-color:#fff}
+footer .fnav{display:flex;flex-direction:column;gap:7px}
+footer .fine{border-top:1px solid rgba(255,255,255,.09);margin-top:34px;padding-top:18px;display:flex;
+  justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8E7974;font-size:12px}
+.views{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#B7A19C;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:6px 13px;margin-bottom:16px}
+
+/* ---------- directory fonti ---------- */
+.fhero{position:relative;overflow:hidden;background:#20151A center 38%/cover no-repeat;color:#fff;padding:64px 24px 0}
+.fhero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.92),rgba(28,14,18,.80) 55%,rgba(20,11,14,.97)),
+             radial-gradient(800px 420px at 80% 0%,rgba(47,91,76,.30),transparent 70%)}
+.fhero .in{max-width:var(--maxw);margin:0 auto;position:relative;z-index:2}
+.fhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.02;letter-spacing:-.028em;
+  margin:20px 0 12px;text-wrap:balance}
+.fhero p{color:#E7D3CD;font-size:16.5px;max-width:700px;line-height:1.6}
+.fhero .stats{margin-top:38px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:6px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s}
+.fcard:hover{transform:translateY(-3px);box-shadow:var(--sh-1);border-color:#DFCCC2}
+.frow{display:flex;gap:13px;padding:15px 16px 12px;align-items:flex-start}
+.ftxt{min-width:0}
+.ftxt h3,.fbody h3{font-size:15px;line-height:1.32;color:var(--ink);font-weight:650;margin-bottom:4px}
+.ftxt h3 a{text-decoration:none;color:inherit}
+.ftxt h3 a:hover{color:var(--wine)}
+.ftxt p{font-size:12.8px;color:var(--muted);line-height:1.48}
+.fbody{padding:0 16px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.fmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+.tagacc{font-size:9.5px;text-transform:uppercase;letter-spacing:.09em;padding:4px 9px;border-radius:999px;
+  background:#EAF1EC;color:#2F5B4C;font-weight:800}
+.tagcat{font-size:9.5px;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--sand-2);color:var(--wine);font-weight:800;letter-spacing:.05em}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 10px}
+.filters button{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;
+  font-size:12.8px;color:var(--ink-2);font-family:inherit;transition:background .14s,border-color .14s,color .14s}
+.filters button:hover{border-color:var(--clay)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.searchbox{width:100%;max-width:460px;padding:13px 20px;border:1px solid var(--line);border-radius:999px;font-size:14px;
+  font-family:inherit;background:#fff;margin:26px 0 4px;box-shadow:var(--sh-1)}
+.searchbox:focus{outline:none;border-color:var(--clay);box-shadow:0 0 0 4px rgba(192,118,90,.16)}
+.hidden{display:none !important}
+.cathead{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--ink);margin:40px 0 14px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.cathead span{font-family:var(--sans);font-size:12px;letter-spacing:.02em;color:var(--muted);font-weight:500}
+.wall{display:flex;gap:12px;overflow-x:auto;padding:6px 0 12px;margin:0;scrollbar-width:thin}
+.wall img{height:122px;width:auto;border-radius:12px;border:1px solid rgba(255,255,255,.18);flex:0 0 auto;opacity:.92;
+  transition:opacity .16s,transform .16s}
+.wall img:hover{opacity:1;transform:translateY(-2px)}
+/* monogrammi (dopo .chip per prevalere) */
+.frow .chip{width:44px;height:44px;border-radius:12px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:800;font-size:13.5px;letter-spacing:.03em;padding:0;box-shadow:inset 0 -14px 20px rgba(0,0,0,.14)}
+
+/* ---------- reveal ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+[data-rv]{animation:rise .62s cubic-bezier(.2,.7,.3,1) both}
+.kpi-card:nth-child(2){animation-delay:.04s}.kpi-card:nth-child(3){animation-delay:.08s}.kpi-card:nth-child(4){animation-delay:.12s}
+.kpi-card:nth-child(5){animation-delay:.16s}.kpi-card:nth-child(6){animation-delay:.20s}.kpi-card:nth-child(7){animation-delay:.24s}.kpi-card:nth-child(8){animation-delay:.28s}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-panel{max-width:460px}
+  .feature{grid-template-columns:minmax(0,1fr)}
+  .toc{position:static;order:-1;border-bottom:1px solid var(--line);padding-bottom:14px}
+  .cov{grid-template-columns:1fr}
+  .howto{grid-template-columns:1fr}
+  nav{order:3;width:100%;margin-left:0;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:6px 9px;white-space:nowrap}
+  .nav-cta{margin-left:auto}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  body{font-size:16px}
+  .topbar .in{padding:10px 18px;gap:12px}
+  .brand .wm{font-size:17px}
+  .hero h1{font-size:clamp(38px,10.5vw,46px)}
+  .hero{padding:52px 20px 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:16px 14px 18px 0}
+  .stat:nth-child(2){border-right:none}
+  main{padding:56px 20px 72px}
+  section{margin-bottom:64px}
+  .research{padding:30px 22px;border-radius:20px}
+  .card{padding:22px}
+  .grid{grid-template-columns:1fr}
+  .report-head .in{padding:40px 20px 52px}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+  .k-num{font-size:28px}
+  .sec-head{gap:10px}
+  footer .fgrid{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr}
+}
+/* ---------- livelli di accesso 2.0 ---------- */
+.gatelock{background:linear-gradient(180deg,#FFFDFB,#F7EEE7);border:1px solid var(--line);border-radius:20px;padding:34px 30px;text-align:center;margin-top:22px}
+.gatelock .gl-badge{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+  color:#fff;background:var(--wine);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+.gatelock h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+.gatelock p{font-size:15px;line-height:1.6;color:var(--body);max-width:54ch;margin:0 auto 18px}
+.gatelock .cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.gatelock .cta{background:var(--wine);color:#fff;box-shadow:0 14px 30px -16px rgba(110,31,43,.8)}
+.gatelock .cta:hover{background:#5A1622}
+.gatelock .ghost-cta{align-self:center;font-size:13.5px;font-weight:600;color:var(--wine);text-decoration:none;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.gatelock .ghost-cta:hover{border-color:var(--clay)}
+.gatelock .fine{font-size:12px;color:var(--muted);margin:0}
+.preview-card .lead{font-size:17px;line-height:1.6;color:var(--ink-2);margin:0 0 18px}
+.preview-card ul{margin:0;padding-left:20px}
+.preview-card li{margin:0 0 10px;color:var(--body);font-size:15px;line-height:1.6}
+.rcard .cover .lock-tag{position:absolute;left:14px;bottom:13px;color:#fff;background:rgba(110,31,43,.92);
+  font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;padding:5px 10px;border-radius:999px}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  [data-rv]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body><div class="progress" id="prog"></div><div class="topbar"><div class="in"><a class="brand" href="../index.html"><span class="mk">W</span><span class="wm">Wine <em>Insights</em></span></a><nav><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#archivio-storico">Storico</a><a href="fonti.html">Fonti</a><a href="../index.html#come-funziona">Metodo</a></nav><a class="nav-cta" href="../index.html#analisi">Report di oggi</a></div></div><script>(function(){var p=document.getElementById("prog");function up(){var h=document.documentElement;var m=(h.scrollHeight-h.clientHeight)||1;var y=h.scrollTop||document.body.scrollTop||0;if(p){p.style.transform="scaleX("+Math.min(1,Math.max(0,y/m))+")";}}up();addEventListener("scroll",up,{passive:true});addEventListener("resize",up);document.documentElement.classList.add("rv");var els=[].slice.call(document.querySelectorAll("[data-rv]"));if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in");});return;}setTimeout(function(){els.forEach(function(e){e.classList.add("in");});},1200);var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px",threshold:.04});els.forEach(function(e){io.observe(e);});})();</script><header class="report-head"><div class="bg" style="background-image:url(../assets/covers/c6.jpg?v=mxu5up0p)"></div><div class="in"><div class="rh-crumb"><a href="../index.html">← Dashboard</a></div><span class="rh-area">Portogallo</span><h1>Report del 18 dicembre 2026</h1><div class="rh-meta"><span>Wine Insights · briefing quotidiano</span><span>17 min di lettura</span><span>Fonte primaria citata per ogni dato</span></div></div></header><main class="report-main"><div class="card article" data-rv><blockquote>Rotazione geografica di oggi: <strong>Portogallo</strong> (giorno 18 mod 10 → indice 8). <strong>Limiti di questa sessione</strong>: i dati su export e consumo sono quelli presentati dall'IVV al forum annuale di ViniPortugal il 26 novembre 2026 e coprono i nove mesi gennaio–settembre 2026 e i dodici mesi a settembre, non l'anno chiuso; la ripartizione per Paese è ripresa da WineFun su fonti IVV, Eurostat Comext e ViniPortugal, e per questo il calo a dodici mesi è indicato come −7,8% da Vinetur (IVV, −27 milioni di litri) e come −7,4% in volume e −4,4% in valore da WineFun: la differenza di perimetro o di fonte non è risolta nelle due pubblicazioni; l'aiuto di 12 milioni al Douro è una <strong>dotazione massima</strong> di un regime eccezionale approvato il 4 settembre 2026 e disciplinato dalla portaria 431/2026/1 del 15 settembre, modificata il 23 settembre, con riparto proporzionale se le domande superano il plafond, e al momento della pubblicazione l'IVDP doveva ancora confermare le domande; il benefício di 76.000 pipas è una delibera unanime del consiglio interprofessionale dell'IVDP che, come ricorda RTP, non obbliga le aziende ad acquistare l'uva; i fatturati di Porto e Douro sono statistiche IVDP riportate da Sic Notícias; il piano Douro 2026–2032 è un documento consegnato al ministro e non ancora attuato; il dato sul bag-in-box è qualitativo e non accompagnato da cifre. Le cinque pubblicazioni sono open access, con affiliazione portoghese prevalente o esclusiva, e lette integralmente; una è una rassegna (Beverages) e una è di febbraio 2026, quindi la più datata del gruppo; la prova sul rame è stata condotta su piantine di vite in sabbia e in condizioni controllate, non su viti innestate in campo.</blockquote>
+<h2 id="sintesi-esecutiva">Sintesi esecutiva</h2>
+<ul>
+<li><strong>Portogallo (1ª area): l'export perde il 5% in valore e l'8,4% in volume nei primi nove mesi del 2026</strong> — 656 milioni di euro e 234,7 milioni di litri, cioè circa 313 milioni di bottiglie; sui dodici mesi a settembre il valore scende a 916,0 milioni (−4,4%, 42 milioni in meno) e il volume a 317,6 milioni di litri (−7,4%). Il consumo interno arretra del 5,5% e le esportazioni, a settembre, valgono il 42% del mercato contro il 37% del 2017: la contrazione dura dal 2023 e ora si muove su entrambi i fronti.</li>
+<li><strong>Portogallo (1ª area): il Douro paga 12 milioni per lasciare l'uva sulla vite</strong> — regime eccezionale approvato in Consiglio dei ministri il 4 settembre, sovvenzione non rimborsabile erogata dall'IVDP in un'unica soluzione, con riparto se le domande superano la dotazione. Il benefício del Porto per la campagna 2026 è fissato a 76.000 pipas, mille più del 2025 ma 28.000 sotto le 104.000 del 2023.</li>
+<li><strong>Portogallo (1ª area): il commercio del Porto perde il 10,2% nel primo semestre, a 134 milioni</strong> — il 2025 si era chiuso a circa 365 milioni (−2%) e il Douro DOC a 235 (−1,5%); l'associazione delle imprese del Porto parla di oltre il 30% di volume perso dal 2000 e il consumo mondiale di vino è calato del 2,7% nel 2025, minimo dal 1957.</li>
+<li><strong>Portogallo (1ª area): il Brasile è il terzo mercato e l'unico dei primi quattro a tenere</strong> — 62,7 milioni di euro (−0,9%) nei nove mesi, quota salita dal 9,2% al 9,6%; il 14% del volume comprato dal Brasile viaggia sopra i 4 euro al litro, contro l'8% del totale. Nel piano di promozione 2027 Stati Uniti, Canada e Brasile assorbono il 44% dell'investimento.</li>
+<li><strong>Portogallo (1ª area): le denominazioni superano metà dell'offerta e il bag-in-box è l'unico formato che cresce</strong> — DOP e IGP valgono 427 milioni di litri nel periodo settembre 2017–settembre 2026 contro 397 milioni nove anni prima; l'unico segmento in aumento, in volume e in valore, è il bag-in-box da 1 a 1,99 euro.</li>
+<li><strong>Ricerca (2ª area): cinque lavori portoghesi, dalla buccia al dealcolato</strong> — kaolin e silicio ispessiscono la cuticola del 40–69% senza toccare zuccheri, pH e acidità; il rame sulle foglie si dissolve solo se arriva Botrytis e non migra nella pianta; nel Douro l'annata pesa sulla foglia più della varietà; il dealcolato resta un problema di aromi; e gli indici da drone di un'annata non si trasferiscono all'anno dopo.</li>
+</ul>
+<h2 id="statistiche-dati">Statistiche &amp; dati</h2>
+<div class="tablewrap"><table><thead><tr><th>Indicatore</th><th>Valore</th><th>Variazione / Nota</th><th>Fonte</th></tr></thead><tbody><tr><td>Export vino, gennaio–settembre 2026</td><td>656 mln €</td><td>−5,0%</td><td><a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV</a></td></tr><tr><td>Export vino, gennaio–settembre 2026</td><td>234,7 mln l</td><td>−8,4%; circa 313 mln di bottiglie</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Export vino, 12 mesi (ott 2025–set 2026)</td><td>916,0 mln €</td><td>−4,4%; 42 mln € in meno</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Export vino, 12 mesi, volume</td><td>317,6 mln l</td><td>−7,4%</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Export, 12 mesi secondo l'IVV</td><td>−7,8%</td><td>pari a −27 mln di litri</td><td><a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV</a></td></tr><tr><td>Consumo interno, 12 mesi</td><td>−5,5%</td><td>dato IVV (Francisco Mateus)</td><td><a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV</a></td></tr><tr><td>Peso dell'export sul mercato</td><td>42%</td><td>37% nel 2017; dato a settembre 2026</td><td><a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV</a></td></tr><tr><td>Vini DOP e IGP venduti</td><td>427 mln l</td><td>contro 397 mln l nove anni prima; oltre metà dell'offerta</td><td><a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV</a></td></tr><tr><td>Francia, gennaio–settembre 2026</td><td>65,8 mln €</td><td>−9,9%</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Stati Uniti, gennaio–settembre 2026</td><td>64,0 mln €</td><td>−4,6%</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Brasile, gennaio–settembre 2026</td><td>62,7 mln €</td><td>−0,9%; quota 9,6% dal 9,2%</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Regno Unito, gennaio–settembre 2026</td><td>57,4 mln €</td><td>+6,1%</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Export 2025</td><td>953,5 mln € / 340,6 mln l</td><td>−1,09% in valore; +1,08% in volume</td><td><a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun</a></td></tr><tr><td>Aiuto Douro per uva non raccolta</td><td>12 mln €</td><td>dotazione massima; sovvenzione non rimborsabile; riparto</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr><tr><td>Benefício Porto 2026</td><td>76.000 pipas</td><td>+1.000 sul 2025; 90.000 nel 2024, 104.000 nel 2023</td><td><a href="https://www.rtp.pt/noticias/economia/governo-anuncia-12me-para-apoiar-viticultores-que-nao-escoem-uva-no-douro_n1763403" target="_blank" rel="noopener">RTP</a></td></tr><tr><td>Vendemmia Douro 2025</td><td>178.000 pipas</td><td>pipa da 550 l: 97,9 mln di litri</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr><tr><td>Porto, giro d'affari 1° semestre 2026</td><td>134 mln €</td><td>−10,2%</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr><tr><td>Porto, giro d'affari 2025</td><td>~365 mln €</td><td>−2%</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr><tr><td>Douro DOC, giro d'affari 2025</td><td>235 mln €</td><td>−1,5%</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr><tr><td>Consumo mondiale di vino 2025</td><td>−2,7%</td><td>minimo dal 1957</td><td><a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a></td></tr></tbody></table></div>
+<h2 id="notizie">Notizie</h2>
+<ul>
+<li><strong>PORTOGALLO (1ª area): l'export arretra su tutti i canali, e il consumo interno non fa da ammortizzatore</strong> — Nei nove mesi gennaio–settembre 2026 il Portogallo ha esportato 656 milioni di euro di vino (−5,0%) e 234,7 milioni di litri (−8,4%), circa 313 milioni di bottiglie; sui dodici mesi a settembre il valore è di 916,0 milioni (−4,4%, 42 milioni in meno) e il volume di 317,6 milioni di litri (−7,4%). L'IVV, che ha presentato i dati al forum annuale di ViniPortugal il 26 novembre, registra anche un consumo interno in calo del 5,5% e ricorda che il commercio totale di vino resta sopra la produzione nazionale: il Paese continua cioè a importare vino per soddisfare la domanda. Nei nove mesi, tra i primi quattro mercati, solo il Regno Unito cresce (+6,1%, 57,4 milioni), mentre Francia (−9,9%, 65,8 milioni), Stati Uniti (−4,6%, 64,0 milioni) e Brasile (−0,9%, 62,7 milioni) arretrano. Il dato strutturale è il peso dell'export, salito al 42% del mercato dal 37% del 2017, con una contrazione che si intensifica dal 2023. Un solo formato va in direzione opposta: il bag-in-box nella fascia 1–1,99 euro, l'unico cresciuto sia in volume sia in valore, in Italia come all'estero; e la qualità regge — i vini DOP e IGP sono 427 milioni di litri nel periodo settembre 2017–settembre 2026 contro 397 milioni nove anni prima, oltre metà dell'offerta venduta. (<a href="https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html" target="_blank" rel="noopener">Vinetur / IVV, 27/11/2026</a> · <a href="https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal" target="_blank" rel="noopener">WineFun, 29/11/2026</a>)</li>
+<li><strong>PORTOGALLO (1ª area): il Douro paga 12 milioni per non raccogliere</strong> — Il regime eccezionale per i viticoltori della Região Demarcada do Douro è stato approvato in Consiglio dei ministri il 4 settembre 2026 con una dotazione di 12 milioni di euro, sotto forma di sovvenzione non rimborsabile, per la superficie che nella campagna 2026/27 resta totalmente o parzialmente non vendemmiata. La portaria 431/2026/1 del 15 settembre stabilisce le regole e dichiara l'obiettivo di «assicurare a questi viticoltori un reddito minimo, prevenendo l'abbandono della vigna»; una modifica del 23 settembre definisce il «coeficiente de não colheita» come il rapporto tra la produzione non raccolta e il maggiore tra la produttività media di riferimento e quella media delle ultime cinque campagne. Chi riceve l'aiuto non può raccogliere, trasformare, commercializzare né destinare in alcun modo l'uva non raccolta; l'IVDP paga in un'unica soluzione con bonifico e, se le domande superano i 12 milioni, applica un riparto proporzionale. Alla scadenza delle domande l'IVDP ha otto giorni per confermare candidature, parcelle e importi. Il ministro della Presidenza, António Leitão Amaro, ha parlato di «soluzione puntuale per quest'anno», diversa dagli aiuti alla distillazione degli anni scorsi, annunciando per il futuro un fondo permanente. (<a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias / Lusa, 10/10/2026</a> · <a href="https://www.rtp.pt/noticias/economia/governo-anuncia-12me-para-apoiar-viticultores-que-nao-escoem-uva-no-douro_n1763403" target="_blank" rel="noopener">RTP, settembre 2026</a>)</li>
+<li><strong>PORTOGALLO (1ª area): 76.000 pipas di benefício e una filiera divisa</strong> — Il consiglio interprofessionale dell'IVDP ha approvato all'unanimità un benefício di 76.000 pipas per la vendemmia 2026, mille più del 2025, contro le 90.000 del 2024 e le 104.000 del 2023: in tre anni il massimo di mosto destinabile al Porto è sceso di 28.000 pipas, il 27%. Il benefício è un impegno tra produzione e commercio, ricorda RTP, ma non obbliga le aziende ad acquistare l'uva. Le reazioni sono tutte in chiaroscuro: Casa do Douro lo definisce «non ideale, ma possibile» e avrebbe preferito la misura dell'«uva para destilar»; Prodouro lamenta che il provvedimento non sia passato dal consiglio interprofessionale e che resti irrisolta la gestione delle eccedenze; l'Associação Lutar pelo Douro lo giudica tardivo, perché molti avevano già venduto a prezzi sotto i costi; la confederazione degli agricoltori (CAP) chiede di estendere gli aiuti a tutto il Paese e denuncia la «entrata massiccia» di vino spagnolo; il PCP parla di uve di qualità lasciate marcire mentre il mercato importa mosti di qualità inferiore. Sul territorio, Sabrosa ha aperto un sostegno ai piccoli viticoltori (circa 60 sostenuti) e Alijó istituirà una tassa turistica di 2 euro per notte e 2 euro per l'arrivo dei battelli-hotel, con il 50% destinato agli agricoltori. (<a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a> · <a href="https://www.rtp.pt/noticias/economia/governo-anuncia-12me-para-apoiar-viticultores-que-nao-escoem-uva-no-douro_n1763403" target="_blank" rel="noopener">RTP</a>)</li>
+<li><strong>PORTOGALLO (1ª area): il Porto perde il 10,2% nel semestre e il Douro DOC l'1,5% in un anno</strong> — Secondo le statistiche dell'IVDP riprese da Sic Notícias, tra gennaio e giugno 2026 il giro d'affari del commercio del vino Porto è sceso del 10,2% a 134 milioni di euro; il 2025 si era chiuso a circa 365 milioni (−2%) e il Douro DOC a 235 milioni (−1,5%). L'Associazione delle imprese del Porto (AEVP) parla di un calo strutturale dei volumi che supera il 30% dal 2000, mentre il consumo mondiale di vino è caduto del 2,7% nel 2025, il livello più basso dal 1957. Il contesto della campagna precedente aiuta a capire l'origine del problema: nel 2025 la vendemmia del Douro si era fermata a 178.000 pipas da 550 litri (97,9 milioni di litri), per la peronospora di maggio–giugno e per il caldo e la siccità di luglio e agosto; un raccolto più corto aveva attutito la crisi di sbocco, che nel 2026 è tornata intera. (<a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a>)</li>
+<li><strong>PORTOGALLO (1ª area): il piano Douro 2026–2032 chiede meno stock, meno ettari e contratti obbligatori</strong> — Il piano esecutivo coordinato dall'IVDP, consegnato al ministro dell'Agricoltura in luglio, fissa obiettivi dichiarati: ridurre del 20% il volume degli stock, aumentare del 10–15% all'anno il prezzo medio dell'uva, crescere del 10% in valore delle esportazioni, ridurre fino a 5.000 ettari le superfici produttive in zone marginalmente vocate e sospendere i nuovi impianti. Prevede inoltre contratti obbligatori di compravendita dell'uva con report annuale all'IVDP, una tassa di sostenibilità ambientale e paesaggistica (che potrà colpire pernottamenti turistici, gite fluviali e treno storico), tracciabilità digitale integrale, un meccanismo volontario per l'uso di aguardente regionale nel Porto e un programma pluriennale di promozione da circa 5 milioni di euro. Vale la pena ricordare come sono andate le misure dell'anno prima: la distillazione del 2024 aveva una dotazione massima di 15 milioni, ma delle 2.607 domande presentate ne furono approvate 2.046, per un importo massimo di 3,6 milioni. (<a href="https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e" target="_blank" rel="noopener">Sic Notícias</a>)</li>
+</ul>
+<h2 id="ricerca-innovazione">Ricerca &amp; Innovazione</h2>
+<ul>
+<li><strong>Vigna e acqua: kaolin e silicio ispessiscono la cuticola del 40–69% e migliorano lo stato idrico senza toccare la maturità tecnica</strong> — Nella prova condotta a Quinta do Bomfim, a Pinhão (Cima Corgo), su Touriga Nacional in due annate, 2023 e 2024, due applicazioni fogliari di una miscela di caolino al 2% con silicio dal 2% all'8% hanno aumentato lo spessore della cuticola della buccia del 42–69% all'invaiatura e del 40–49% alla vendemmia. Il contenuto totale di cere epicuticolari resta invariato ma cambia la composizione: gli acidi carbossilici scendono dal 64,6% al 26,5–31,3% e i triterpeni pentaciclici salgono al 61,4–66,8%, con l'acido oleanolico dall'1,28% al 10,6%. Il δ13C del mosto è più negativo nel trattamento con 4% di silicio, segnale di miglior stato idrico, mentre zuccheri, pH e acidità totale non cambiano: la maturità tecnologica resta quella del controllo. Le due annate hanno però regimi termici lontani — indice di Huglin 2976,2 nel 2023 contro 3986,5 nel 2024, pioggia aprile–settembre da 177,0 a 93,6 mm, giorni sopra 35 °C da 25 a 35 — e i vini ottenuti mostrano acidità volatile più bassa e più esteri e alcoli. (<a href="https://doi.org/10.3389/fpls.2026.1906889" target="_blank" rel="noopener">Frontiers in Plant Science, 12/08/2026 — open access</a>)</li>
+<li><strong>Difesa: il rame resta sulla foglia e si scioglie solo quando arriva il fungo</strong> — Su piantine di vite trattate con 5 microgrammi di rame per centimetro quadro — un ottavo del limite europeo annuo di 40 — e inoculate tre giorni dopo con Botrytis cinerea, la spettroscopia a raggi X alla sorgente europea di Grenoble mostra che senza fungo il rame resta in gran parte non trasformato sulla superficie, mentre con il fungo si dissolve e si lega a composti carbossilici e tiolici, con riduzione parziale. Il punto che conta per la difesa: malgrado la trasformazione, il rame non migra verso le foglie non trattate, il fusto e le radici, e resta tutto su o dentro le foglie esposte. Il lavoro conclude che le formulazioni nanometriche di ossido di rame possono trattenersi sulla foglia e rilasciare rame ionico solo su innesco del patogeno, aumentando l'efficienza per unità di rame applicato. Il limite dichiarato è contestuale: viti germogliate in sabbia, in camera di crescita, e Vitis vinifera subsp. sylvestris, non innestate in campo. (<a href="https://doi.org/10.1039/d5en01102g" target="_blank" rel="noopener">Environmental Science: Nano, pubblicato online il 24/02/2026 — open access</a>)</li>
+<li><strong>Clima e terroir: nel Douro Superior l'annata pesa più della varietà sul metaboloma della foglia</strong> — Sei varietà autoctone (Alicante Bouschet, Donzelinho Tinto, Malvasia Preta, Tinto Cão, Touriga Franca, Touriga Nacional) coltivate a Quinta do Ataíde, 160 metri di quota, sono state campionate alla maturazione nel 2023 e nel 2024: 56 metaboliti primari annotati, 45 dei quali influenzati in modo significativo dall'annata e/o dalla varietà (32 dall'annata, 34 dalla varietà), ma solo cinque mostrano un'interazione anno × varietà — acido piruvico, myo-inositolo, fenilalanina, quercetina e dimero dell'acido deidroascorbico. L'analisi multivariata separa prima gli anni e poi, molto meno, le varietà; Tinto Cão è il più stabile, Donzelinho Tinto quello che si riorganizza di più, con un aumento di metaboliti dello stress e del carbonio nel 2024, l'anno più caldo e secco. La lettura agronomica: la varietà protegge i percorsi metabolici centrali, mentre il clima decide il profilo complessivo. (<a href="https://doi.org/10.3389/fmolb.2026.1987988" target="_blank" rel="noopener">Frontiers in Molecular Biosciences, 25/11/2026 — open access</a>)</li>
+<li><strong>Enologia: il dealcolato è un problema di aromi prima che di impianti</strong> — La rassegna portoghese di Fraunhofer Portugal AWAM e UTAD passa in rassegna le tecnologie fisiche ammesse dall'UE dopo il regolamento 2021/2117: osmosi inversa e colonna a cono rotante sono già mature industrialmente, nanofiltrazione, distillazione osmotica e pervaporazione promettono selettività e temperature più basse ma restano a scala di laboratorio o pilota. Il punto vero è la perdita di esteri e composti aromatici attivi: il vino dealcolato è più difficile da bere di quanto sia da produrre. Il mercato spinge — le bevande no/low alcohol valgono 11 miliardi di dollari nel 2022 contro 7,8 nel 2018 secondo IWSR, e il mercato europeo del vino senza alcol è atteso in crescita del 10,4% all'anno fino al 2033 — ma costi operativi, durata delle membrane e fouling restano i vincoli dichiarati. (<a href="https://doi.org/10.3390/beverages12120154" target="_blank" rel="noopener">Beverages, 05/12/2026 — open access</a>)</li>
+<li><strong>Tecnologia: gli indici da drone di un'annata non valgono per quella successiva</strong> — In un vigneto di Verdelho a Fajã da Ovelha, Madeira, 330 metri quadrati, nove repliche e cinque indici spettrali (NDVI, NDRE, GNDVI, GLI, NGRDI) rilevati con sensore MicaSense Altum in due stagioni molto diverse — 77,3 mm di pioggia e 1411 gradi-giorno nel 2024, 249,1 mm e 1525 nel 2025 — le correlazioni con resa e qualità sono state numerose solo in modo nominale nel 2024, più rare nel 2025, e nessuna resta significativa dopo la correzione per test multipli. Resa media per pianta quasi identica (3,03 contro 2,98 kg) ma bacche più piccole nel 2025 (12,84 contro 14,15 mm di diametro). Conclusione degli autori: gli indici restano utili per descrivere la variabilità spaziale, non come predittori trasferibili senza più anni e più siti. (<a href="https://doi.org/10.3390/rs18213650" target="_blank" rel="noopener">Remote Sensing, 23/10/2026 — open access</a>)</li>
+</ul>
+<h2 id="conoscenza-enologica-del-giorno">Conoscenza enologica del giorno</h2>
+<p><strong>La pipa, il benefício e i 12 milioni: l'aritmetica di un aiuto per non raccogliere</strong></p>
+<p>Il Douro ragiona in pipas: una pipa vale 550 litri, e il benefício — la quantità di mosto che ogni produttore può destinare al Porto — è la principale fonte di reddito di molti viticoltori della valle. Con le 76.000 pipas fissate per il 2026, l'equivalente in volume è di 41,8 milioni di litri di mosto; alle circa 1.000 euro per pipa che la media storica attribuisce ai viticoltori, quel benefício vale intorno ai 76 milioni di euro di corrispettivi. Se tutte quelle pipas restassero non raccolte, i 12 milioni stanziati dal Governo varrebbero 157,9 euro per pipa, cioè 0,29 euro per litro, appena il 16% del valore che il benefício avrebbe garantito.</p>
+<p>È una proporzione, non una previsione: l'aiuto si calcola su un «coeficiente de não colheita» rispetto alle produttività di riferimento, ha un tetto e può essere ripartito, e riguarda solo l'uva che rimane sulla pianta. Serve però a leggere la scelta: lo Stato non si sostituisce al mercato, accompagna un'uscita. E serve anche a misurare la traiettoria: dalle 104.000 pipas del 2023 alle 76.000 del 2026, il tetto è calato di 28.000 pipas, 15,4 milioni di litri in meno, il 27%. Nel 2025 la vendemmia del Douro si era fermata a 178.000 pipas, 97,9 milioni di litri: il benefício 2026 equivale a poco più di due quinti di quel raccolto.</p>
+<p>C'è poi un precedente che vale la pena tenere a mente ogni volta che si legge «dotazione». La distillazione del 2024 aveva un plafond di 15 milioni di euro: furono presentate 2.607 domande, ne furono approvate 2.046 e l'importo massimo riconosciuto fu di 3,6 milioni, cioè il 24% della cifra annunciata. La domanda di uscita dal mercato è frenata anche dal costo di dichiararla.</p>
+<h2 id="fonti">Fonti</h2>
+<ul>
+<li>Vinetur / IVV — Exportações de vinho português caem 7,8% em 12 meses, agravando pressão sobre produtores (27/11/2026) — https://www.vinetur.com/pt/20261127112064/portuguese-wine-exports-fell-78-over-12-months-deepening-pressure-on-producers.html</li>
+<li>WineFun — Brasil amplia parcela nas exportações de vinho de Portugal (29/11/2026) — https://winefun.com.br/brasil-amplia-parcela-nas-exportacoes-de-vinho-de-portugal</li>
+<li>Sic Notícias / Lusa — Douro: Governo disponibiliza 12 milhões de euros a viticultores que deixaram uvas por vindimar (10/10/2026) — https://sicnoticias.pt/economia/2026-10-10-douro-governo-disponibiliza-12-milhoes-de-euros-a-viticultores-que-deixaram-uvas-por-vindimar-fb599e7e</li>
+<li>RTP — Governo anuncia 12 M€ para apoiar viticultores que não escoem uva no Douro (settembre 2026) — https://www.rtp.pt/noticias/economia/governo-anuncia-12me-para-apoiar-viticultores-que-nao-escoem-uva-no-douro_n1763403</li>
+<li>Frontiers in Plant Science — Monteiro et al., Strengthening grapevine berry physiology and composition through kaolin–silicon foliar applications under summer stress in Mediterranean vineyard (12/08/2026) — https://doi.org/10.3389/fpls.2026.1906889</li>
+<li>Environmental Science: Nano — Salvador et al., Evidence of copper (nano)formulation biotransformations triggered by Botrytis cinerea on grapevine leaves for targeted plant protection (24/02/2026) — https://doi.org/10.1039/d5en01102g</li>
+<li>Frontiers in Molecular Biosciences — Leaf primary metabolomic profiling of autochthonous grapevine varieties under Douro Superior terroir (25/11/2026) — https://doi.org/10.3389/fmolb.2026.1987988</li>
+<li>Beverages — A Brief Review on Dealcoholized Wine: Market, Technologies, Challenges, and Future (05/12/2026) — https://doi.org/10.3390/beverages12120154</li>
+<li>Remote Sensing — Interannual Variation in UAV Vegetation Index Relationships with Grapevine Yield and Quality: A Two-Year Case Study in Madeira (23/10/2026) — https://doi.org/10.3390/rs18213650</li>
+</ul></div><div class="pager"><span></span><a href="2026-12-13.html">Più vecchio (13 dicembre 2026) →</a></div></main><footer><div class="in"><div class="fgrid"><div class="fbrand"><img src="../assets/logo-wine-insights-white.png" alt="Wine Insights — Data. Knowledge. Better Decisions."><p>Business intelligence quotidiana sul vino: statistiche di settore, notizie, ricerca scientifica e innovazione in viticoltura ed enologia. Un progetto di <strong>Alberto Cugnetto PhD</strong> con <strong>AutoClaw</strong>.</p><div class="views"><span id="view-count">…</span> visualizzazioni</div><script>(function () {var el = document.getElementById("view-count");if (!el) return;var url = "https://abacus.jasoncameron.dev/hit/wine-insights-site/total";var done = false;function show(n, note) { el.textContent = Number(n).toLocaleString("it-IT") + (note ? " " + note : ""); }function fallback() { if (done) return; done = true; var loc = 0; try { loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10); } catch (e) {} show(loc, "(questo dispositivo)"); }try { var loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10) + 1; localStorage.setItem("wiLocalViews", String(loc)); } catch (e) {}try { var xhr = new XMLHttpRequest(); xhr.open("GET", url); xhr.responseType = "json";xhr.onload = function () { if (xhr.status === 200 && xhr.response && typeof xhr.response.value === "number") { done = true; show(xhr.response.value); } else { fallback(); } };xhr.onerror = fallback; xhr.send(); } catch (e) { fallback(); }try { fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); }).then(function (g) {var cc = (g.country_code || "").toUpperCase();var list = ["IT","US","FR","DE","GB","CH","ES","PT","AT","BE","NL","LU","BR","AR","CL","MX","CA","AU","NZ","ZA","CN","JP","IN","KR"];var key = (cc && list.indexOf(cc) >= 0) ? "geo-" + cc : "geo-ALTRO";var x = new XMLHttpRequest(); x.open("GET", "https://abacus.jasoncameron.dev/hit/wine-insights-geo/" + key); x.send();}).catch(function () {}); } catch (e) {}})();</script></div><div><h4>Naviga</h4><div class="fnav"><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca scientifica</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#come-funziona">Come funziona</a></div></div><div><h4>Fonti &amp; rete</h4><div class="fnav"><a href="../fonti.html">Directory delle fonti</a><a href="https://growine.it/" target="_blank" rel="noopener">GROWINE — Wine Consulting</a><a href="https://www.linkedin.com/in/alberto-cugnetto-ph-d-03aa3418/" target="_blank" rel="noopener">LinkedIn</a></div></div></div><div class="fine"><span>Contenuti generati automaticamente da ricerche web: verificare i dati numerici sulle fonti originali prima di decisioni commerciali o pubblicazioni.</span><span>Aggiornato il 19 dicembre 2026 alle ore 09:34 · Europe/Rome</span></div></div></footer></body></html>
