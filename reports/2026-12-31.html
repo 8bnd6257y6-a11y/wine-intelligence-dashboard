@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Insights — Report del 31 dicembre 2026</title>
+<meta name="description" content="Report Wine Insights del 31 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta name="theme-color" content="#17100F">
+<meta property="og:title" content="Wine Insights — Report del 31 dicembre 2026">
+<meta property="og:description" content="Report Wine Insights del 31 dicembre 2026: statistiche, notizie, ricerca e innovazioni sul vino.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1113; --ink-2:#3A2C2E; --body:#403235; --muted:#7C6669;
+  --wine:#6E1F2B; --wine-2:#8E3A46; --clay:#C0765A; --clay-2:#D89B7E;
+  --sand:#FAF5F0; --sand-2:#F4EAE2; --paper:#FFFFFF; --line:#E8DAD1;
+  --sage:#2F5B4C; --gold:#BE9A46;
+  --maxw:1180px; --r:18px;
+  --serif:'Fraunces',ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
+  --sh-1:0 1px 2px rgba(26,17,19,.04),0 8px 24px -12px rgba(26,17,19,.14);
+  --sh-2:0 2px 6px rgba(26,17,19,.05),0 26px 50px -24px rgba(26,17,19,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--sand);color:var(--body);line-height:1.65;font-size:16.5px;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-feature-settings:"kern" 1,"liga" 1}
+img{max-width:100%}
+a{color:var(--wine);text-underline-offset:.18em;text-decoration-thickness:1px}
+::selection{background:#E8C9BE;color:var(--ink)}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4px}
+
+/* ---------- barra di avanzamento + topbar ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,var(--wine),var(--clay) 70%,var(--gold));z-index:60;transition:transform .1s linear}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(250,245,240,.82);
+  backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(232,218,209,.9)}
+.topbar .in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:22px;padding:12px 24px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
+.brand .mk{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;color:#fff;font-size:15px;
+  font-family:var(--serif);font-weight:600;background:linear-gradient(145deg,var(--wine-2),var(--wine) 70%,#4A1420);
+  box-shadow:inset 0 -8px 14px rgba(0,0,0,.22),0 4px 10px -6px rgba(110,31,43,.7)}
+.brand .wm{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.brand .wm em{font-style:italic;color:var(--wine)}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--ink-2);text-decoration:none;font-size:13.5px;font-weight:500;padding:7px 11px;border-radius:9px;
+  transition:background .16s,color .16s}
+nav a:hover{background:var(--sand-2);color:var(--wine)}
+.nav-cta{flex:0 0 auto;text-decoration:none;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#fff;
+  background:var(--ink);padding:9px 15px;border-radius:999px;transition:background .16s,transform .16s}
+.nav-cta:hover{background:var(--wine);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#20151A;color:#fff;padding:76px 24px 0}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 42%;opacity:.42;
+  transform:scale(1.04);filter:saturate(.92)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.90) 0%,rgba(28,14,18,.80) 45%,rgba(20,11,14,.96) 100%),
+             radial-gradient(900px 460px at 78% 8%,rgba(192,118,90,.28),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.30;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:3px 3px;mix-blend-mode:overlay}
+.hero .in{position:relative;z-index:3;max-width:var(--maxw);margin:0 auto}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.20);padding:7px 14px;border-radius:999px;font-size:12.5px;
+  letter-spacing:.04em;color:#F6E6E1;font-weight:500;text-transform:uppercase}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:var(--clay-2);box-shadow:0 0 0 3px rgba(216,155,126,.25);
+  animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,74px);line-height:.98;
+  letter-spacing:-.028em;margin:22px 0 0;color:#fff;text-wrap:balance}
+.hero h1 em{font-style:italic;color:#F0C9B6;font-weight:300}
+.hero .deck{color:#EBD8D2;font-size:17.5px;line-height:1.62;max-width:520px;margin:20px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--sand);color:var(--ink);text-decoration:none;
+  font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  box-shadow:0 10px 28px -14px rgba(0,0,0,.7)}
+.cta span{transition:transform .18s}
+.cta:hover{transform:translateY(-2px);background:#fff}
+.cta:hover span{transform:translateX(3px)}
+.cta-ghost{display:inline-flex;align-items:center;gap:8px;color:#F2DFD9;text-decoration:none;font-size:14px;font-weight:500;
+  padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.26);transition:background .18s,border-color .18s}
+.cta-ghost:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.45)}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:30px;font-size:13.5px;color:#D9C2BC}
+.meta-row .author{color:#fff;font-weight:600}
+.meta-row a{color:#F3E3E4;text-decoration:none;border-bottom:1px solid rgba(243,227,228,.35);padding-bottom:1px}
+.meta-row a:hover{border-color:#F3E3E4}
+.meta-row .sep{width:1px;height:14px;background:rgba(255,255,255,.22)}
+.growine{display:flex;align-items:center;gap:9px}
+.growine-logo{height:22px;width:auto;display:block;opacity:.92}
+.growine-link{display:inline-flex;align-items:center}
+.growine-link:hover{opacity:.75}
+/* pannello report in hero */
+.hero-panel{position:relative;background:rgba(255,252,250,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:14px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.85);display:flex;flex-direction:column;gap:12px}
+.hp-top{display:flex;justify-content:space-between;align-items:center;padding:2px 6px 0;font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#E4CBC5;font-weight:600}
+.hp-cover{position:relative;height:158px;border-radius:14px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.hp-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.55))}
+.hp-area{position:absolute;left:12px;bottom:11px;z-index:2;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  font-weight:700;color:#2A1A1D;background:rgba(250,245,240,.94);padding:5px 11px;border-radius:999px}
+.hp-list{list-style:none;padding:0 4px;display:flex;flex-direction:column;gap:9px}
+.hp-list li{position:relative;padding-left:15px;font-size:13.2px;line-height:1.45;color:#EFDCD6}
+.hp-list li:before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--clay-2)}
+.hp-link{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#fff;font-size:13.5px;
+  font-weight:600;padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.12);transition:background .18s}
+.hp-link:hover{background:rgba(255,255,255,.20)}
+/* strip numeri */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:46px;border-top:1px solid rgba(255,255,255,.16);position:relative;z-index:3}
+.stat{padding:22px 22px 26px 0;border-right:1px solid rgba(255,255,255,.10)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1;color:#fff;letter-spacing:-.02em}
+.stat span{display:block;margin-top:7px;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#D3BAB4;font-weight:500}
+.notice{background:rgba(190,154,70,.14);border:1px solid rgba(190,154,70,.45);color:#F4E2BC;padding:10px 16px;
+  border-radius:12px;display:inline-block;margin-top:18px;font-size:13.5px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- marquee titoli ---------- */
+.marquee{background:#160E11;color:#E9D6D0;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.07)}
+.marquee .track{display:flex;gap:0;width:max-content;animation:marq 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:14px;padding:13px 26px;font-size:13px;white-space:nowrap;color:#E2CCC6}
+.marquee span:after{content:"✦";color:var(--clay);font-size:11px;margin-left:8px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- layout ---------- */
+main{max-width:var(--maxw);margin:0 auto;padding:76px 24px 96px}
+section{margin-bottom:88px;scroll-margin-top:88px}
+.overline{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.20em;text-transform:uppercase;
+  color:var(--wine);font-weight:700}
+.overline .n{font-family:var(--mono);font-size:11px;letter-spacing:0;color:var(--muted);border:1px solid var(--line);
+  border-radius:6px;padding:2px 6px;background:#fff}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:12px 0 26px;flex-wrap:wrap}
+h2.sec{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,40px);line-height:1.06;
+  letter-spacing:-.02em;color:var(--ink);margin:0;text-wrap:balance}
+.sec-head .lead{font-size:15px;color:var(--muted);max-width:420px;line-height:1.55}
+.sec-head .lead a{font-weight:600}
+
+/* ---------- card generica ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--sh-1)}
+.tablewrap{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+th{background:var(--sand-2);color:var(--ink);text-align:left;padding:11px 14px;font-size:11px;text-transform:uppercase;
+  letter-spacing:.11em;font-weight:700;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid #F1E6DF;vertical-align:top;color:var(--body)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#FCF7F3}
+td strong{color:var(--ink);font-variant-numeric:tabular-nums}
+table.compact{font-size:12.5px}
+table.compact th,table.compact td{padding:7px 10px}
+
+/* ---------- report in evidenza ---------- */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:start}
+.feature>*{min-width:0}
+.feature .article{box-shadow:var(--sh-2)}
+.toc{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
+.toc .toc-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.toc ol{list-style:none;counter-reset:t;display:flex;flex-direction:column;gap:2px;margin:0}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:10px;text-decoration:none;color:var(--ink-2);font-size:13.5px;padding:8px 10px;border-radius:9px;line-height:1.35}
+.toc a:before{content:counter(t,decimal-leading-zero);font-family:var(--mono);font-size:10.5px;color:var(--clay);padding-top:2px}
+.toc a:hover{background:#fff;color:var(--wine)}
+.toc .toc-meta{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+/* ---------- griglia report ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:22px}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden;display:flex;
+  flex-direction:column;gap:0;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s;box-shadow:var(--sh-1)}
+.rcard:hover{transform:translateY(-5px);box-shadow:var(--sh-2)}
+.rcard .cover{position:relative;height:172px;background:var(--wine) center/cover no-repeat;overflow:hidden}
+.rcard .cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.02),rgba(20,11,14,.62));
+  transition:opacity .22s}
+.rcard:hover .cover:before{opacity:.85}
+.rcard .cover .cc{position:absolute;inset:0}
+.rcard .cover .tag{position:absolute;left:14px;top:13px;color:#2A1A1D;background:rgba(250,245,240,.94);
+  font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:5px 11px;border-radius:999px}
+.rcard .cover .dd{position:absolute;left:16px;bottom:12px;color:#fff;font-family:var(--serif);font-size:26px;letter-spacing:-.02em;line-height:1}
+.rcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.rcard .date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rcard ul{margin:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.rcard li{position:relative;padding-left:14px;font-size:13.8px;color:var(--ink-2);line-height:1.48}
+.rcard li:before{content:"";position:absolute;left:0;top:.6em;width:5px;height:1px;background:var(--clay);border-radius:2px}
+.rcard a.more{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;text-decoration:none;color:var(--wine);
+  display:inline-flex;align-items:center;gap:6px}
+.rcard a.more:hover{gap:10px;transition:gap .18s}
+.count-note{font-size:13px;color:var(--muted);margin-top:20px}
+
+/* ---------- KPI cards ---------- */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:14px}
+.kpi-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px 15px;display:flex;
+  flex-direction:column;gap:8px;transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden}
+.kpi-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--clay);opacity:.55}
+.kpi-card:hover{transform:translateY(-3px);box-shadow:var(--sh-1)}
+.k-top{display:flex;justify-content:space-between;gap:8px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);font-weight:700}
+.k-num{font-family:var(--serif);font-size:clamp(26px,2.3vw,32px);line-height:1;letter-spacing:-.025em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.k-num.neg{color:#9A3B34}
+.k-num.pos{color:var(--sage)}
+.k-unit{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+.k-lab{font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.k-lab b{font-weight:600;color:var(--ink)}
+
+/* ---------- copertura geografica ---------- */
+.cov{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:4px}
+.cov-row{display:grid;grid-template-columns:104px 1fr 32px;align-items:center;gap:12px}
+.cov-row .nm{font-size:13px;font-weight:600;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cov-bar{height:8px;border-radius:999px;background:var(--sand-2);overflow:hidden}
+.cov-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--wine),var(--clay));
+  transform-origin:0 50%;animation:grow .9s cubic-bezier(.2,.7,.3,1) both}
+.cov-row .vl{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ---------- banda ricerca ---------- */
+.research{background:#17100F;color:#F3E3DD;border-radius:26px;padding:44px 44px 40px;position:relative;overflow:hidden}
+.research:before{content:"";position:absolute;inset:0;background:radial-gradient(680px 320px at 88% -10%,rgba(192,118,90,.26),transparent 65%),
+  radial-gradient(520px 300px at 5% 110%,rgba(47,91,76,.30),transparent 70%);pointer-events:none}
+.research .overline{color:var(--clay-2);position:relative}
+.research h2.sec{color:#fff;position:relative}
+.research .lead{color:#CDB6B0;position:relative}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px;position:relative}
+.res-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 19px;
+  display:flex;flex-direction:column;gap:9px;transition:background .2s,transform .2s}
+.res-card:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}
+.res-badge{align-self:flex-start;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#0F2E25;
+  background:#8FC6B1;padding:4px 9px;border-radius:999px}
+.res-card h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25;color:#fff;letter-spacing:-.01em}
+.res-card p{font-size:13px;line-height:1.5;color:#D3BDB7}
+.res-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:4px}
+.res-foot span{font-size:11px;color:#9C8883;letter-spacing:.06em;text-transform:uppercase}
+.res-card a{font-size:12.5px;font-weight:700;color:#F0C9B6;text-decoration:none}
+.res-card a:hover{text-decoration:underline}
+
+/* ---------- directory in home ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:14px;margin-top:8px}
+.tile{position:relative;height:196px;border-radius:18px;overflow:hidden;background:var(--wine) center/cover no-repeat;display:block;text-decoration:none}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,14,.05),rgba(20,11,14,.78));
+  transition:opacity .2s}
+.tile:hover:before{opacity:.86}
+.tile .ov{position:absolute;inset:0}
+.tile .lb{position:absolute;left:16px;right:16px;bottom:15px;color:#fff;font-family:var(--serif);font-weight:400;
+  font-size:20px;line-height:1.2;z-index:2;letter-spacing:-.01em}
+.tile .lb small{display:block;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:#EBCFC7;margin-top:5px}
+
+/* ---------- come funziona ---------- */
+.howto{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center}
+.howto img{width:100%;border:1px solid var(--line);border-radius:16px;background:#fff}
+.howto ul{margin:14px 0 0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.howto li{position:relative;padding-left:20px;font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.howto li:before{content:"→";position:absolute;left:0;top:0;color:var(--clay);font-size:13px}
+.note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
+
+/* ---------- articolo ---------- */
+.article h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,40px);color:var(--ink);margin:8px 0 6px;letter-spacing:-.02em}
+.article h2{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.5vw,28px);color:var(--ink);letter-spacing:-.015em;
+  padding-left:0;border-left:none;margin:40px 0 14px;display:flex;align-items:baseline;gap:12px}
+.article h2:before{content:"";width:22px;height:2px;background:var(--clay);border-radius:2px;flex:0 0 auto;transform:translateY(-6px)}
+.article h3{font-size:18px;font-weight:700;margin:26px 0 8px;color:var(--ink);line-height:1.35}
+.article p{margin:12px 0;font-size:16.8px;line-height:1.78;color:var(--body)}
+.article ul,.article ol{margin:12px 0 14px;padding-left:0;list-style:none}
+.article ul li{position:relative;padding-left:20px;margin:11px 0;font-size:16.3px;line-height:1.72}
+.article ul li:before{content:"";position:absolute;left:2px;top:.75em;width:6px;height:6px;border-radius:50%;
+  background:var(--clay);opacity:.85}
+.article ol{counter-reset:a;padding-left:0}
+.article ol li{position:relative;padding-left:26px;margin:11px 0;counter-increment:a}
+.article ol li:before{content:counter(a);position:absolute;left:0;top:.1em;font-family:var(--mono);font-size:11px;color:var(--clay)}
+.article blockquote{background:var(--sand-2);border-left:3px solid var(--clay);padding:16px 20px;border-radius:0 14px 14px 0;
+  color:var(--ink-2);margin:20px 0;font-size:15.5px;font-style:italic;font-family:var(--serif)}
+.article hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+.article code{background:var(--sand-2);border-radius:6px;padding:1px 6px;font-size:.88em;font-family:var(--mono)}
+.article pre{background:#221719;color:#F5E4DE;border-radius:14px;padding:18px;overflow-x:auto;margin:16px 0}
+.article pre code{background:none;color:inherit}
+.article strong{color:var(--ink);font-weight:650}
+.article table{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.6px}
+.article .tablewrap{margin:18px 0}
+.article td{font-size:13.6px;line-height:1.5}
+.article table td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.article a{font-weight:500}
+.meta{color:var(--muted);font-size:13px}
+.crumb{font-size:13.5px;margin-bottom:18px}
+.crumb a{text-decoration:none;font-weight:600}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.pager a{font-weight:600;text-decoration:none;color:var(--wine);font-size:14px;background:#fff;border:1px solid var(--line);
+  padding:11px 18px;border-radius:999px;transition:transform .16s,box-shadow .16s}
+.pager a:hover{transform:translateY(-2px);box-shadow:var(--sh-1)}
+
+/* ---------- testata pagina report ---------- */
+.report-head{position:relative;overflow:hidden;background:#1B1113;color:#fff;padding:0}
+.report-head .bg{position:absolute;inset:0;background-size:cover;background-position:center 45%;opacity:.34}
+.report-head:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(18,10,12,.94),rgba(26,14,18,.86) 58%,rgba(22,12,16,.96) 100%),
+             radial-gradient(760px 380px at 82% 12%,rgba(192,118,90,.22),transparent 70%)}
+.report-head .in{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:56px 24px 64px}
+.report-head .rh-crumb a{color:#E7CFC9;text-decoration:none;font-size:13px;font-weight:600}
+.report-head .rh-crumb a:hover{color:#fff}
+.report-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,58px);line-height:1.02;
+  letter-spacing:-.03em;margin:18px 0 0;color:#fff;max-width:900px;text-wrap:balance}
+.report-head .rh-area{display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:rgba(250,245,240,.94);
+  color:#2A1A1D;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;padding:6px 13px;border-radius:999px}
+.report-head .rh-meta{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:16px;color:#D9C2BC;font-size:13.5px}
+.report-main{max-width:920px;margin:-54px auto 0;padding:0 24px 90px;position:relative;z-index:3}
+.report-main .article{box-shadow:0 30px 70px -40px rgba(26,17,19,.5);border-radius:22px;padding:40px 46px}
+@media(max-width:720px){.report-main .article{padding:26px 20px}}
+
+/* ---------- archivio ---------- */
+.archbox{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:16px;overflow:hidden}
+.archbox summary{cursor:pointer;padding:17px 20px;font-weight:600;color:var(--ink);font-size:14.5px;list-style:none;
+  display:flex;align-items:center;gap:10px;user-select:none}
+.archbox summary::-webkit-details-marker{display:none}
+.archbox summary:before{content:"+";font-family:var(--mono);font-size:15px;color:var(--wine);width:18px;text-align:center;transition:transform .18s}
+.archbox[open] summary:before{content:"–"}
+.archbox summary:hover{background:#FCF7F3}
+.archbox .archbody{border-top:1px solid var(--line);padding:8px 20px 20px}
+.month{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:16px 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:6px 14px;font-size:13px;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.chip:hover{background:var(--sand-2);border-color:var(--clay);color:var(--wine);text-decoration:none}
+
+/* ---------- footer ---------- */
+footer{background:#17100F;color:#C9B4AF;padding:52px 24px 40px;font-size:13px;line-height:1.7}
+footer .in{max-width:var(--maxw);margin:0 auto}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;align-items:start}
+footer .fbrand{display:flex;flex-direction:column;gap:10px}
+footer .fbrand img{height:30px;width:auto;align-self:flex-start;opacity:.95}
+footer .fbrand p{color:#A9928D;max-width:340px}
+footer h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8E7974;margin-bottom:10px;font-weight:700}
+footer a{color:#EBD8D2;text-decoration:none;border-bottom:1px solid rgba(235,216,210,.25)}
+footer a:hover{color:#fff;border-color:#fff}
+footer .fnav{display:flex;flex-direction:column;gap:7px}
+footer .fine{border-top:1px solid rgba(255,255,255,.09);margin-top:34px;padding-top:18px;display:flex;
+  justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8E7974;font-size:12px}
+.views{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#B7A19C;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:6px 13px;margin-bottom:16px}
+
+/* ---------- directory fonti ---------- */
+.fhero{position:relative;overflow:hidden;background:#20151A center 38%/cover no-repeat;color:#fff;padding:64px 24px 0}
+.fhero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,11,14,.92),rgba(28,14,18,.80) 55%,rgba(20,11,14,.97)),
+             radial-gradient(800px 420px at 80% 0%,rgba(47,91,76,.30),transparent 70%)}
+.fhero .in{max-width:var(--maxw);margin:0 auto;position:relative;z-index:2}
+.fhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.02;letter-spacing:-.028em;
+  margin:20px 0 12px;text-wrap:balance}
+.fhero p{color:#E7D3CD;font-size:16.5px;max-width:700px;line-height:1.6}
+.fhero .stats{margin-top:38px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:6px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s}
+.fcard:hover{transform:translateY(-3px);box-shadow:var(--sh-1);border-color:#DFCCC2}
+.frow{display:flex;gap:13px;padding:15px 16px 12px;align-items:flex-start}
+.ftxt{min-width:0}
+.ftxt h3,.fbody h3{font-size:15px;line-height:1.32;color:var(--ink);font-weight:650;margin-bottom:4px}
+.ftxt h3 a{text-decoration:none;color:inherit}
+.ftxt h3 a:hover{color:var(--wine)}
+.ftxt p{font-size:12.8px;color:var(--muted);line-height:1.48}
+.fbody{padding:0 16px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.fmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+.tagacc{font-size:9.5px;text-transform:uppercase;letter-spacing:.09em;padding:4px 9px;border-radius:999px;
+  background:#EAF1EC;color:#2F5B4C;font-weight:800}
+.tagcat{font-size:9.5px;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--sand-2);color:var(--wine);font-weight:800;letter-spacing:.05em}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 10px}
+.filters button{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;
+  font-size:12.8px;color:var(--ink-2);font-family:inherit;transition:background .14s,border-color .14s,color .14s}
+.filters button:hover{border-color:var(--clay)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.searchbox{width:100%;max-width:460px;padding:13px 20px;border:1px solid var(--line);border-radius:999px;font-size:14px;
+  font-family:inherit;background:#fff;margin:26px 0 4px;box-shadow:var(--sh-1)}
+.searchbox:focus{outline:none;border-color:var(--clay);box-shadow:0 0 0 4px rgba(192,118,90,.16)}
+.hidden{display:none !important}
+.cathead{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--ink);margin:40px 0 14px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.cathead span{font-family:var(--sans);font-size:12px;letter-spacing:.02em;color:var(--muted);font-weight:500}
+.wall{display:flex;gap:12px;overflow-x:auto;padding:6px 0 12px;margin:0;scrollbar-width:thin}
+.wall img{height:122px;width:auto;border-radius:12px;border:1px solid rgba(255,255,255,.18);flex:0 0 auto;opacity:.92;
+  transition:opacity .16s,transform .16s}
+.wall img:hover{opacity:1;transform:translateY(-2px)}
+/* monogrammi (dopo .chip per prevalere) */
+.frow .chip{width:44px;height:44px;border-radius:12px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:800;font-size:13.5px;letter-spacing:.03em;padding:0;box-shadow:inset 0 -14px 20px rgba(0,0,0,.14)}
+
+/* ---------- reveal ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+[data-rv]{animation:rise .62s cubic-bezier(.2,.7,.3,1) both}
+.kpi-card:nth-child(2){animation-delay:.04s}.kpi-card:nth-child(3){animation-delay:.08s}.kpi-card:nth-child(4){animation-delay:.12s}
+.kpi-card:nth-child(5){animation-delay:.16s}.kpi-card:nth-child(6){animation-delay:.20s}.kpi-card:nth-child(7){animation-delay:.24s}.kpi-card:nth-child(8){animation-delay:.28s}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-panel{max-width:460px}
+  .feature{grid-template-columns:minmax(0,1fr)}
+  .toc{position:static;order:-1;border-bottom:1px solid var(--line);padding-bottom:14px}
+  .cov{grid-template-columns:1fr}
+  .howto{grid-template-columns:1fr}
+  nav{order:3;width:100%;margin-left:0;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:6px 9px;white-space:nowrap}
+  .nav-cta{margin-left:auto}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  body{font-size:16px}
+  .topbar .in{padding:10px 18px;gap:12px}
+  .brand .wm{font-size:17px}
+  .hero h1{font-size:clamp(38px,10.5vw,46px)}
+  .hero{padding:52px 20px 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:16px 14px 18px 0}
+  .stat:nth-child(2){border-right:none}
+  main{padding:56px 20px 72px}
+  section{margin-bottom:64px}
+  .research{padding:30px 22px;border-radius:20px}
+  .card{padding:22px}
+  .grid{grid-template-columns:1fr}
+  .report-head .in{padding:40px 20px 52px}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+  .k-num{font-size:28px}
+  .sec-head{gap:10px}
+  footer .fgrid{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr}
+}
+/* ---------- livelli di accesso 2.0 ---------- */
+.gatelock{background:linear-gradient(180deg,#FFFDFB,#F7EEE7);border:1px solid var(--line);border-radius:20px;padding:34px 30px;text-align:center;margin-top:22px}
+.gatelock .gl-badge{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+  color:#fff;background:var(--wine);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+.gatelock h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+.gatelock p{font-size:15px;line-height:1.6;color:var(--body);max-width:54ch;margin:0 auto 18px}
+.gatelock .cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.gatelock .cta{background:var(--wine);color:#fff;box-shadow:0 14px 30px -16px rgba(110,31,43,.8)}
+.gatelock .cta:hover{background:#5A1622}
+.gatelock .ghost-cta{align-self:center;font-size:13.5px;font-weight:600;color:var(--wine);text-decoration:none;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.gatelock .ghost-cta:hover{border-color:var(--clay)}
+.gatelock .fine{font-size:12px;color:var(--muted);margin:0}
+.preview-card .lead{font-size:17px;line-height:1.6;color:var(--ink-2);margin:0 0 18px}
+.preview-card ul{margin:0;padding-left:20px}
+.preview-card li{margin:0 0 10px;color:var(--body);font-size:15px;line-height:1.6}
+.rcard .cover .lock-tag{position:absolute;left:14px;bottom:13px;color:#fff;background:rgba(110,31,43,.92);
+  font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;padding:5px 10px;border-radius:999px}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  [data-rv]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body><div class="progress" id="prog"></div><div class="topbar"><div class="in"><a class="brand" href="../index.html"><span class="mk">W</span><span class="wm">Wine <em>Insights</em></span></a><nav><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#archivio-storico">Storico</a><a href="fonti.html">Fonti</a><a href="../index.html#come-funziona">Metodo</a></nav><a class="nav-cta" href="../index.html#analisi">Report di oggi</a></div></div><script>(function(){var p=document.getElementById("prog");function up(){var h=document.documentElement;var m=(h.scrollHeight-h.clientHeight)||1;var y=h.scrollTop||document.body.scrollTop||0;if(p){p.style.transform="scaleX("+Math.min(1,Math.max(0,y/m))+")";}}up();addEventListener("scroll",up,{passive:true});addEventListener("resize",up);document.documentElement.classList.add("rv");var els=[].slice.call(document.querySelectorAll("[data-rv]"));if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in");});return;}setTimeout(function(){els.forEach(function(e){e.classList.add("in");});},1200);var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px",threshold:.04});els.forEach(function(e){io.observe(e);});})();</script><header class="report-head"><div class="bg" style="background-image:url(../assets/covers/c5.jpg?v=mybfauzc)"></div><div class="in"><div class="rh-crumb"><a href="../index.html">← Dashboard</a></div><span class="rh-area">Stati Uniti</span><h1>Report del 31 dicembre 2026</h1><div class="rh-meta"><span>Wine Insights · briefing quotidiano</span><span>15 min di lettura</span><span>Fonte primaria citata per ogni dato</span></div></div></header><main class="report-main"><div class="card article" data-rv><blockquote>Rotazione geografica di oggi: <strong>Stati Uniti</strong> (giorno 31 mod 10 → indice 1). <strong>Limiti di questa sessione</strong>: il dato NIQ copre le quattro settimane al 12 dicembre 2026 ed è stato letto attraverso il riassunto di Vinetur, perché la pagina di Wine Industry Advisor che lo riporta non era accessibile e quella di Wine Business mostrava solo il titolo; la stima di raccolto 2026 (2,0–2,5 milioni di tonnellate) è del broker Turrentine nella newsletter di dicembre 2026, non una stima ufficiale CDFA, che per il 2026 arriva in primavera; il dato sugli acri (439.115) è il Vineyard Mapping Project di Land IQ al 1° agosto 2026 e conta tutte le viti da vino in piedi, comprese quelle non ancora produttive; la rassegna dell'anno è di Wine Industry Insight, testata di settore, e i numeri su chiusure e licenziamenti vengono da notifiche WARN e stampa locale; le quattro pubblicazioni peer-reviewed sono ad accesso aperto, la quinta (DefoliationCAM) è un preprint arXiv non ancora peer-reviewed e viene presentata come tale. I temi del report del 1° dicembre (retail a ottobre, DtC 2025, vendemmia 2025, estirpi) non sono ripetuti.</blockquote>
+<h2 id="sintesi-esecutiva">Sintesi esecutiva</h2>
+<ul>
+<li><strong>USA (1ª area): il retail di vino accelera la caduta nel cuore delle feste — −5,5% in valore e −6,4% in volume nelle quattro settimane al 12 dicembre</strong> — peggio delle quattro settimane precedenti (−4,7% e −5,9%): il vino fermo perde il 6,2% in valore e il 6,9% in volume, gli spumanti arretrano del 2,6% e del 2,8% proprio nel mese in cui di solito tengono. L'unica categoria in crescita è il vino senza alcol, +20,5% in valore.</li>
+<li><strong>USA (1ª area): per NIQ il 57% della perdita è domanda debole, il 34% distribuzione</strong> — le promozioni pesano solo il 6%, in calo dal 10% del report precedente; l'ultima settimana rilevata vale 437,1 milioni di dollari, 24,4 milioni in più della settimana prima.</li>
+<li><strong>USA (1ª area): la vendemmia californiana 2026 è la più corta della serie — 2,0–2,5 milioni di tonnellate stimate da Turrentine</strong> — raccolta partita a fine giugno sulla Central Coast e un mese in anticipo nella San Joaquin Valley, rese 20–40% sotto la media, grappoli radi per lo shatter alla fioritura; eppure i prezzi del bulk restano ai minimi: Napa Cabernet 10–15 $/gallone, California Appellation sotto i 2 $.</li>
+<li><strong>USA (1ª area): 439.115 acri di viti da vino in piedi, con circa 16.300 acri non ancora produttivi e forse 15.000 messi a riposo nel 2026</strong> — il vigneto californiano si sfoltisce per esaurimento, non per un programma di estirpo, e il broker avverte che il raccolto corto non ha risolto l'eccesso di scorte.</li>
+<li><strong>USA (1ª area): l'anno dei licenziamenti — Gallo chiude un impianto in Napa Valley (93 posti), Jackson Family Wines chiude Carneros Hill in Sonoma, Foley ferma la produzione di Chalone a Soledad</strong> — mentre la distribuzione si riorganizza tra collassi e accordi: Southern Glazer's paga 12,5 milioni di dollari per chiudere un'indagine federale, Empire Merchants e RNDC escono di scena.</li>
+<li><strong>Ricerca (2ª area): cinque lavori statunitensi, dall'acquaporina al sensore solare</strong> — l'acquaporina PIP2;1 controlla la chiusura stomatica sotto stress idrico moderato; CRISPR sui geni MLO dà resistenza all'oidio se resta una frazione di allele wild-type; l'incendio Kincade mostra che il vigneto brucia meno del bosco ma non fa da tagliafuoco; 140 professionisti non concordano sull'invecchiamento potenziale; un sistema edge-AI solare misura la defogliazione da insetti con macro-F1 0,84.</li>
+</ul>
+<h2 id="statistiche-dati">Statistiche &amp; dati</h2>
+<div class="tablewrap"><table><thead><tr><th>Indicatore</th><th>Valore</th><th>Variazione / Nota</th><th>Fonte</th></tr></thead><tbody><tr><td>Retail vino USA, 4 settimane al 12/12/2026</td><td>−5,5% valore</td><td>−6,4% volume; 4 settimane precedenti: −4,7% e −5,9%</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Vino fermo, 4 settimane al 12/12</td><td>−6,2% valore</td><td>−6,9% volume</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Spumante, 4 settimane al 12/12</td><td>−2,6% valore</td><td>−2,8% volume</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Vino senza alcol, 4 settimane al 12/12</td><td>+20,5% valore</td><td>+12,8% volume</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Ultima settimana (al 12/12)</td><td>437,1 mln $</td><td>+24,4 mln (+5,9%) sulla settimana precedente (412,7)</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Driver della perdita (NIQ)</td><td>domanda debole 57%</td><td>distribuzione 34%; promozioni 6% (da 10%)</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Prezzo medio implicito per cassa</td><td>+0,96%</td><td>calcolo derivato da valore e volume, non corretto per l'inflazione</td><td><a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ</a></td></tr><tr><td>Stima raccolto California 2026</td><td>2,0–2,5 mln t</td><td>rese 20–40% sotto la media; stima del broker Turrentine</td><td><a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine</a></td></tr><tr><td>Vino 2026 in vendita a inizio dicembre</td><td>2,5 mln di galloni</td><td>2,9 mln nel 2025; a inizio gennaio 2025 erano 4,2 mln</td><td><a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine</a></td></tr><tr><td>Vini di annate vecchie invenduti</td><td>~11 mln di galloni</td><td>metà dei bianchi 2025, quasi tutti i bianchi 2024 e più vecchi, gran parte dei rossi 2024 e più vecchi</td><td><a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine</a></td></tr><tr><td>Prezzo bulk del Cabernet di Napa</td><td>10–15 $/gallone</td><td>California Appellation: sotto i 2 $/gallone</td><td><a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine</a></td></tr><tr><td>Viti da vino in piedi (1/8/2026)</td><td>439.115 acri</td><td>Land IQ; ~16.300 acri non portanti, forse 15.000 a riposo nel 2026</td><td><a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine</a></td></tr><tr><td>Gallo, chiusura impianto Napa Valley</td><td>93 posti</td><td>licenziamenti anche in altre quattro sedi californiane</td><td><a href="https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22" target="_blank" rel="noopener">Wine Industry Insight</a></td></tr><tr><td>Jackson Family Wines</td><td>13 licenziamenti</td><td>chiusura definitiva di Carneros Hill Winery; notifica WARN del 12 febbraio 2026</td><td><a href="https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22" target="_blank" rel="noopener">Wine Industry Insight</a></td></tr><tr><td>Southern Glazer's</td><td>12,5 mln $</td><td>chiusura di un'indagine federale su presunta corruzione e fatture false</td><td><a href="https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22" target="_blank" rel="noopener">Wine Industry Insight</a></td></tr></tbody></table></div>
+<h2 id="notizie">Notizie</h2>
+<ul>
+<li><strong>USA (1ª area): il retail di vino scivola di nuovo, e stavolta anche gli spumanti perdono il Natale</strong> — Nelle quattro settimane al 12 dicembre 2026, secondo i dati NIQ diffusi il 22 dicembre, le vendite di vino in dollari sono calate del 5,5% e i volumi del 6,4% sull'anno prima: il doppio passo indietro rispetto alle quattro settimane al 5 dicembre (−4,7% e −5,9%). Il vino fermo, che è la parte più grande del mercato, segna −6,2% in valore e −6,9% in volume; lo spumante, che nel periodo natalizio di solito corre, arretra del 2,6% in valore e del 2,8% in volume. L'unico segno positivo resta il vino senza alcol, +20,5% in valore e +12,8% in volume. NIQ attribuisce il calo per il 57% alla domanda debole, per il 34% a problemi di distribuzione e solo per il 6% al minor supporto promozionale, in discesa dal 10% del report precedente: un quadro che indica un consumatore che compra meno, non un assortimento che costa di più. Nell'ultima settimana rilevata il giro d'affari è stato di 437,1 milioni di dollari, 24,4 milioni sopra i 412,7 della settimana precedente, un rimbalzo delle feste che non cambia la traiettoria del mese. (<a href="https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html" target="_blank" rel="noopener">Vinetur / NIQ, 23/12/2026</a>)</li>
+<li><strong>USA (1ª area): «The Longest Small Crop» — il raccolto 2026 è corto, il mercato del bulk no</strong> — Nella newsletter di dicembre, il broker Turrentine stima il raccolto californiano 2026 tra 2,0 e 2,5 milioni di tonnellate: una vendemmia partita a fine giugno sulla Central Coast e circa un mese in anticipo nella San Joaquin Valley, con rese 20–40% sotto la media per il caldo anomalo di febbraio–marzo, poi freddo, pioggia e vento alla fioritura che hanno provocato shatter e grappoli più piccoli; in alcune zone della San Joaquin, riferiscono i broker, il 2026 potrebbe essere «tra le migliori annate» per fenolici e colore. Ma il mercato del vino sfuso resta lungo: a inizio dicembre sono in vendita 2,5 milioni di galloni di vino 2026, contro circa 2,9 milioni di ciascuna delle tre annate precedenti allo stesso punto, e a inizio gennaio 2025 gli acquirenti ne trovavano 4,2 milioni. Sotto, restano circa 11 milioni di galloni di annate vecchie che non hanno trovato compratore o hanno rifiutato l'offerta: metà dei bianchi 2025, quasi tutti i bianchi 2024 e più vecchi, gran parte dei rossi 2024 e precedenti. I prezzi lo dicono: Cabernet di Napa 10–15 $/gallone, Cabernet di California Appellation sotto i 2 $, Sauvignon Blanc di Lodi 4–6 $, Pinot Grigio 2026 5,50–6,00 $. La raccomandazione ai viticoltori è di chiudere i contratti 2027 prima della potatura e di non aspettarsi prezzi più alti solo perché il raccolto è corto. (<a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine, dicembre 2026</a>)</li>
+<li><strong>USA (1ª area): 439.115 acri in piedi e 15.000 a riposo — il vigneto si sfoltisce da solo</strong> — Il Vineyard Mapping Project di Land IQ contava al 1° agosto 2026 439.115 acri di vitigni da vino ancora in terra, un dato che non distingue tra vigneto coltivato e vigneto abbandonato; Turrentine ci somma circa 16.300 acri non ancora produttivi e possibilmente altri 15.000 acri «mothballed», messi a riposo nel 2026, che non hanno dato frutto. È la risposta del mercato a due anni di prezzi bassi senza un programma di estirpo: si smette di coltivare, non si estirpa. La lettura del broker è che il 2026 «non ha consegnato la correzione attesa dall'industria»: l'offerta è più leggera in superficie, tra i vigneti, ma resta pesante sotto, tra scorte di prodotto finito e vini vecchi sul bulk. (<a href="https://www.winebusiness.com/news/link/326388" target="_blank" rel="noopener">Wine Business / Turrentine, dicembre 2026</a>)</li>
+<li><strong>USA (1ª area): l'anno in cui le cantine hanno chiuso i cancelli — Gallo, Jackson Family, Chalone, Boisset</strong> — La rassegna di fine anno di Wine Industry Insight elenca le chiusure che hanno segnato il 2026. Gallo, la prima azienda del Paese, chiude un impianto di produzione in Napa Valley e licenzia 93 persone in quattro altre sedi californiane tra cantine e tasting room. Jackson Family Wines, sesta azienda USA, chiude definitivamente la Carneros Hill Winery in Sonoma (notifica WARN del 12 febbraio, 13 licenziamenti). Chalone Vineyard, del gruppo Foley Family Wines, licenzia il personale di cantina e smette di produrre a Soledad, in Monterey County. Jean-Charles Boisset chiude Chateau Buena Vista a Napa e il JCB Tasting Salon a Yountville. Legend Napa Valley, contoterzista di American Canyon, chiude in mezzo alla vendemmia; a Modesto un produttore di tappi taglia 66 posti. E la lista dei vigneti in vendita comprende McManis Family Vineyards, 3.500 acri, messo in difficoltà anche dal boicottaggio canadese dei vini americani. (<a href="https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22" target="_blank" rel="noopener">Wine Industry Insight, 24/12/2026</a>)</li>
+<li><strong>USA (1ª area): si rompe anche la catena della distribuzione</strong> — Il 2026 è stato l'anno del collasso di Empire Merchants, ex primo grossista di New York, e dell'implosione di RNDC, il numero due nazionale, in quindici mesi; Southern Glazer's ha pagato 12,5 milioni di dollari per chiudere un'indagine federale su presunte corruzioni e fatture false legate alle vendite di vino nei supermercati californiani. La crisi arriva anche dal credito: una causa da 17,5 milioni di dollari contro una cantina di Sonoma, il fallimento di un noleggiatore francese di barili con milioni di costi imprevisti per i produttori di Napa. Sul fronte legale, la Corte Suprema ha rifiutato il ricorso dell'Ohio sul commercio interstatale del vino, e la rassegna la chiama una «vittoria di Pirro»: la partita tra Stati resta aperta. (<a href="https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22" target="_blank" rel="noopener">Wine Industry Insight, 24/12/2026</a>)</li>
+</ul>
+<h2 id="ricerca-innovazione">Ricerca &amp; Innovazione</h2>
+<ul>
+<li><strong>Vigna e acqua: l'acquaporina PIP2;1 spegne gli stomi nella siccità moderata, non nell'emergenza</strong> — Il gruppo di UC Davis ha usato CRISPR-Cas9 per knoccare il gene PIP2;1 dell'acquaporina in Chardonnay, confrontando due linee knockout indipendenti con il wild-type. Sotto stress idrico moderato le knockout hanno mostrato fotosintesi netta più alta, una conduttanza stomatica tendenzialmente maggiore e un potenziale idrico fogliare di mezzogiorno più negativo a parità di potenziale all'alba; nessuna differenza nella conduttanza mesofillica né nella vulnerabilità della conduttanza idraulica fogliare (Kleaf). Conclusione: PIP2;1 contribuisce alla chiusura stomatica sotto deficit moderato, ma non è richiesto per il calo di Kleaf durante la disidratazione. Resta da verificare se quella chiusura protegga le foglie dalle tensioni xilematiche che causano embolia: la risposta apre una via genetica alla selezione di vitigni che risparmiano acqua senza chiudere del tutto la fotosintesi. (<a href="https://doi.org/10.3389/fpls.2026.1969229" target="_blank" rel="noopener">Frontiers in Plant Science, 11/12/2026 — open access</a>)</li>
+<li><strong>Difesa: la resistenza all'oidio si può decifrare gene per gene, purché non si esageri con l'editing</strong> — Il gruppo dell'Oregon State University ha generato, tramite embriogenesi somatica, knockout multipli dei quattro geni MLO di clade V (MLO3, MLO4, MLO13, MLO17) di vite e li ha testati contro Erysiphe necator. La gerarchia di contributo alla suscettibilità vede MLO17 in testa, seguito da MLO3 e MLO13, mentre MLO4 è un modificatore minore: la sua perdita, in combinazione con gli altri, migliora la resistenza in modo modesto ma costante. Il dato pratico è che i mutanti con una frazione di allele MLO4 wild-type (chimerismo) non presentano gli effetti pleiotropici dello sviluppo — mentre i mutanti mlo4 mostrano difetti nella fioritura. La conclusione: la resistenza completa si può separare dalle penalità di crescita mantenendo una soglia minima di funzionalità; un'immunità «totale» fatta con l'editing, senza questo equilibrio, costa alla pianta. (<a href="https://doi.org/10.3390/plants15203168" target="_blank" rel="noopener">Plants, 16/10/2026 — open access</a>)</li>
+<li><strong>Clima: il vigneto brucia meno del bosco, ma non è un tagliafuoco</strong> — Lo studio di UC Davis analizza con dati aperti (Sentinel-2, OpenET, gridMET, mappe NOAA del fumo, OSM) l'incendio Kincade, che nell'ottobre 2019 bruciò 77.758 acri in Sonoma County, distrusse 374 strutture e portò alla maggiore evacuazione della storia della contea. Su 4.581 campi di vigna (8.813,2 ha), il dNBR (l'indice di gravità del bruciato) medio dei pixel di vigneto è 0,130 contro 0,337 del bosco: un contrasto descrittivo netto, ma i test di confine mostrano che non esiste un effetto «tagliafuoco» universale (tau −0,0166 a 100 m, coefficiente GAM −0,111, Moran's I residuo 0,611). Tutti i vigneti mappati hanno avuto fumo sopra almeno un giorno, con 7,78 giorni di fumo potenziale per campo; il 34,2% dei nodi della rete stradale sono strade senza uscita; e i vigneti dentro il perimetro mostrano un deficit di verde più prolungato fino al 2021 (rapporto di recupero 0,815 dentro, 0,854 fuori). Meno bruciatura non è sopravvivenza: il messaggio è per chi pianifica l'interfaccia urbano-rurale. (<a href="https://doi.org/10.3389/frsus.2026.1997548" target="_blank" rel="noopener">Frontiers in Sustainability, 27/10/2026 — open access</a>)</li>
+<li><strong>Enologia: l'invecchiamento potenziale non ha una voce comune, nemmeno tra professionisti</strong> — Cinque panel di esperti (Bordeaux, Londra, San Paolo, Chengdu e Davis), 140 professionisti in tutto, hanno degustato alla cieca 13 vini argentini di un solo produttore — nove rossi e quattro bianchi, da 3 a 35 anni — valutando piacere, finestra di invecchiamento e descrittori. Il nucleo di descrittori condivisi è di 54 su 83 per i rossi, ma l'uso dei descrittori è meno simile di quanto il caso prevedrebbe, con Bordeaux più orientata a struttura ed evoluzione. La finestra proiettata si accorcia con l'età del vino (odds ratio 0,30 ogni 10,9 anni) e resta però larga a ogni età: anche per il vino di 35 anni oltre un terzo dei panelisti lo colloca all'optimum o più in là. Il piacere è solo debolmente legato alla finestra (rho 0,37). Per gli enologi: la distribuzione dei giudizi è più informativa della categoria singola. (<a href="https://doi.org/10.1038/s41538-026-01229-0" target="_blank" rel="noopener">npj Science of Food, 30/12/2026 — open access</a>)</li>
+<li><strong>Tecnologia: un sensore solare «edge» misura la defogliazione da insetti e la manda via LoRa</strong> — DefoliationCAM (Università del Nebraska–Lincoln) è un sistema a energia solare per valutare la gravità della defogliazione nelle vigne: YOLOX-Nano individua la fascia del cordone in immagini 4K (mAP@0,5 93,2%, precisione 94,1%, richiamata 92,5%, 39 ms su Jetson Orin Nano), poi un classificatore MobileNet con attention legge patch di 320×320 pixel su 29.674 patch raccolte in campo, divise in background e quattro livelli di danno. Il merge dei livelli moderato e severo riduce lo squilibrio da 40:1 a 8,8:1; con quattro classi il macro-F1 è 0,77 senza ricampionamento e 0,84 con patch sintetiche, battendo ResNet-50 (0,75) con 1,08 M di parametri contro 23,52 M. Le previsioni a livello di patch diventano un punteggio di severità NGDS con soglie al 9% e al 29%, e il sistema ha fatto un deployment di 39 giorni con due unità. <strong>È un preprint arXiv, non peer-reviewed.</strong> (<a href="https://arxiv.org/abs/2610.20879" target="_blank" rel="noopener">arXiv, 14/10/2026, v2 1/12/2026</a>)</li>
+</ul>
+<h2 id="conoscenza-enologica-del-giorno">Conoscenza enologica del giorno</h2>
+<p><strong>Quanto vale un gallone: l'aritmetica del vino sfuso californiano</strong></p>
+<p>Un gallone americano vale 3,785 litri, cioè 5,05 bottiglie da 0,75. Così i 10–15 dollari al gallone del Cabernet di Napa nella lista Turrentine diventano 1,98–2,97 dollari a bottiglia di vino sfuso: il prezzo della materia prima prima di cantina, imbottigliamento, distribuzione e margine. I lotti «California Appellation» a meno di 2 $/gallone stanno sotto 0,40 $ a bottiglia. La forbice tra le due denominazioni — più di cinque volte — è la stessa che separa il prezzo del vigneto buono dal prezzo del vigneto di pianura.</p>
+<p>Le stesse conversioni misurano le scorte: i 2,5 milioni di galloni di vino 2026 in vendita a inizio dicembre sono circa 12,6 milioni di bottiglie; gli 11 milioni di galloni di annate vecchie invendute sono circa 55,6 milioni di bottiglie, 41,6 milioni di litri. In tutto, lo stock di vino che aspetta un compratore sulla carta del bulk vale più di 68 milioni di bottiglie equivalenti, quasi sei volte quello che la California ha messo in vendita con l'annata 2026.</p>
+<p>Ultimo conto: la stima Turrentine di 2,0–2,5 milioni di tonnellate, distribuita su 439.115 acri di viti in piedi, dà 4,6–5,7 tonnellate per acro — ma è un'ipotesi dichiarata, perché il conteggio Land IQ include anche le viti non produttive e i 15.000 acri a riposo. Il punto resta lo stesso: con prezzi sotto i 15 $/gallone, la vendemmia corta non basta a rialzare il mercato, finché sotto ci sono 11 milioni di galloni che cercano ancora un destino.</p>
+<h2 id="fonti">Fonti</h2>
+<ul>
+<li>Vinetur — U.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec 12 (23/12/2026) — https://www.vinetur.com/en/20261223113977/us-retail-wine-sales-fell-55-in-the-four-weeks-through-dec-12-deepening-the-decline.html</li>
+<li>Wine Business — Turrentine Brokerage, The Longest Small Crop (dicembre 2026) — https://www.winebusiness.com/news/link/326388</li>
+<li>Wine Industry Insight — Year In Review: Top Wine Stories of 2026 (24/12/2026) — https://www.wineindustryinsight.com/p/new-post-6b448f3219081b22</li>
+<li>Frontiers in Plant Science — Albuquerque et al., PIP2;1 aquaporin contributes to stomatal closure in grapevine leaves during water stress (11/12/2026) — https://doi.org/10.3389/fpls.2026.1969229</li>
+<li>Plants — Gouthu &amp; Deluc, CRISPR-Cas9 Editing of Grapevine Clade V-Related MLO Genes: Grapevine Powdery Mildew Resistance (Erysiphe necator) and Plant Development Effects (16/10/2026) — https://doi.org/10.3390/plants15203168</li>
+<li>Frontiers in Sustainability — Farajpoor et al., Multisource remote sensing and geospatial analysis of vineyard wildfire impacts and exposure: the 2019 Kincade Fire (27/10/2026) — https://doi.org/10.3389/frsus.2026.1997548</li>
+<li>npj Science of Food — Urvieta et al., Cross-cultural assessment of wine aging potential and sensory profiles by wine professionals (30/12/2026) — https://doi.org/10.1038/s41538-026-01229-0</li>
+<li>arXiv — Li et al., DefoliationCAM: An Edge-AI System for Real-Time Insect Defoliation Severity Assessment in Grapevines (14/10/2026, v2 1/12/2026, preprint) — https://arxiv.org/abs/2610.20879</li>
+</ul></div><div class="pager"><span></span><a href="2026-12-28.html">Più vecchio (28 dicembre 2026) →</a></div></main><footer><div class="in"><div class="fgrid"><div class="fbrand"><img src="../assets/logo-wine-insights-white.png" alt="Wine Insights — Data. Knowledge. Better Decisions."><p>Business intelligence quotidiana sul vino: statistiche di settore, notizie, ricerca scientifica e innovazione in viticoltura ed enologia. Un progetto di <strong>Alberto Cugnetto PhD</strong> con <strong>AutoClaw</strong>.</p><div class="views"><span id="view-count">…</span> visualizzazioni</div><script>(function () {var el = document.getElementById("view-count");if (!el) return;var url = "https://abacus.jasoncameron.dev/hit/wine-insights-site/total";var done = false;function show(n, note) { el.textContent = Number(n).toLocaleString("it-IT") + (note ? " " + note : ""); }function fallback() { if (done) return; done = true; var loc = 0; try { loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10); } catch (e) {} show(loc, "(questo dispositivo)"); }try { var loc = parseInt(localStorage.getItem("wiLocalViews") || "0", 10) + 1; localStorage.setItem("wiLocalViews", String(loc)); } catch (e) {}try { var xhr = new XMLHttpRequest(); xhr.open("GET", url); xhr.responseType = "json";xhr.onload = function () { if (xhr.status === 200 && xhr.response && typeof xhr.response.value === "number") { done = true; show(xhr.response.value); } else { fallback(); } };xhr.onerror = fallback; xhr.send(); } catch (e) { fallback(); }try { fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); }).then(function (g) {var cc = (g.country_code || "").toUpperCase();var list = ["IT","US","FR","DE","GB","CH","ES","PT","AT","BE","NL","LU","BR","AR","CL","MX","CA","AU","NZ","ZA","CN","JP","IN","KR"];var key = (cc && list.indexOf(cc) >= 0) ? "geo-" + cc : "geo-ALTRO";var x = new XMLHttpRequest(); x.open("GET", "https://abacus.jasoncameron.dev/hit/wine-insights-geo/" + key); x.send();}).catch(function () {}); } catch (e) {}})();</script></div><div><h4>Naviga</h4><div class="fnav"><a href="../index.html#analisi">Ultimo report</a><a href="../index.html#ricerca">Ricerca scientifica</a><a href="../index.html#indicatori">Indicatori</a><a href="../index.html#archivio">Archivio</a><a href="../index.html#come-funziona">Come funziona</a></div></div><div><h4>Fonti &amp; rete</h4><div class="fnav"><a href="../fonti.html">Directory delle fonti</a><a href="https://growine.it/" target="_blank" rel="noopener">GROWINE — Wine Consulting</a><a href="https://www.linkedin.com/in/alberto-cugnetto-ph-d-03aa3418/" target="_blank" rel="noopener">LinkedIn</a></div></div></div><div class="fine"><span>Contenuti generati automaticamente da ricerche web: verificare i dati numerici sulle fonti originali prima di decisioni commerciali o pubblicazioni.</span><span>Aggiornato il 31 dicembre 2026 alle ore 11:30 · Europe/Rome</span></div></div></footer></body></html>
